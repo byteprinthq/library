@@ -2,4 +2,9 @@
 
 ## 1.0.0
 
-First release: the library of eggs, add, compare and update, take back, remove, and create a server. One card for each game with its kinds inside. Eggs repaired for newer versions, public server lists off, a check of addresses and runtimes, tests/run.sh. A Zrzur Bot egg; bots of another chat service removed. The page says what was started and what was only checked.
+- 242 well-known games and programs as cards, with all kinds of a game inside
+- Add an egg with a press, compare and update it later, take a change back, remove it, and create a server right there
+- Eggs repaired for newer versions, and listing on public server lists switched off
+- Addresses, container images and runtimes were checked; the page says which ones we really started and which we only checked
+- An egg for a Zrzur bot
+- A new server starts with the memory and disk its card shows
