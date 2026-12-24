@@ -1,0 +1,3230 @@
+[
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/proxy/bedrock/waterdog_pe/egg-waterdog-pe.json",
+  "name": "Waterdog PE",
+  "why": "the same as another entry"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "mordhau/egg-mordhau-wine.json",
+  "name": "Mordhau Wine",
+  "why": "the panel refuses it (a variable twice or without rules)"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "7_days_to_die/egg-7-days-to-die.json",
+  "name": "7 Days To Die",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "7_days_to_die/egg-pterodactyl-7-days-to-die.json",
+  "name": "7 Days To Die",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "abiotic_factor/egg-pterodactyl-abiotic-factor.json",
+  "name": "Abiotic Factor",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ark_survival_ascended/egg-a-r-k--survival-ascended.json",
+  "name": "ARK: Survival Ascended",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ark_survival_ascended/egg-pterodactyl-a-r-k--survival-ascended.json",
+  "name": "ARK: Survival Ascended",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ark_survival_evolved/egg-ark--survival-evolved.json",
+  "name": "Ark: Survival Evolved",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ark_survival_evolved/egg-pterodactyl-ark--survival-evolved.json",
+  "name": "Ark: Survival Evolved",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "arma/arma3/egg-arma3.json",
+  "name": "Arma 3",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "arma/arma3/egg-pterodactyl-arma3.json",
+  "name": "Arma 3",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "arma/arma_reforger/egg-pterodactyl-arma-reforger.json",
+  "name": "Arma Reforger",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "assetto_corsa/egg-assetto-corsa--freeroam--a-i.json",
+  "name": "Assetto Corsa (Freeroam + AI)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "assetto_corsa/egg-assetto-corsa.json",
+  "name": "Assetto Corsa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "assetto_corsa/egg-pterodactyl-assetto-corsa--freeroam--a-i.json",
+  "name": "Assetto Corsa (Freeroam + AI)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "assetto_corsa/egg-pterodactyl-assetto-corsa.json",
+  "name": "Assetto Corsa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "astro_colony/egg-astro-colony.json",
+  "name": "Astro Colony",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "astro_colony/egg-pterodactyl-astro-colony.json",
+  "name": "Astro Colony",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "astroneer/egg-astroneer-dedicated-server.json",
+  "name": "Astroneer Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "astroneer/egg-pterodactyl-astroneer-dedicated-server.json",
+  "name": "Astroneer Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "avorion/egg-avorion.json",
+  "name": "Avorion",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "avorion/egg-pterodactyl-avorion.json",
+  "name": "Avorion",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "banana_shooter/pterodactyl-egg-banana-shooter.json",
+  "name": "Banana Shooter",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "barotrauma/egg-barotrauma.json",
+  "name": "Barotrauma",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "barotrauma/egg-pterodactyl-barotrauma.json",
+  "name": "Barotrauma",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "battalion_legacy/egg-b-a-t-t-a-l-i-o-n--legacy.json",
+  "name": "BATTALION: Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "battalion_legacy/egg-pterodactyl-b-a-t-t-a-l-i-o-n--legacy.json",
+  "name": "BATTALION: Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "black_mesa/egg-black-mesa.json",
+  "name": "Black Mesa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "black_mesa/egg-pterodactyl-black-mesa.json",
+  "name": "Black Mesa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "brickadia/egg-brickadia.json",
+  "name": "Brickadia",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "brickadia/pterodactyl-egg-brickadia.json",
+  "name": "Brickadia",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "citadel/egg-citadel--forged-with-fire.json",
+  "name": "Citadel: Forged with Fire",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "citadel/egg-pterodactyl-citadel--forged-with-fire.json",
+  "name": "Citadel: Forged with Fire",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "colony_survival/egg-colony-survival.json",
+  "name": "Colony Survival",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "colony_survival/egg-pterodactyl-colony-survival.json",
+  "name": "Colony Survival",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "conan_exiles/pterodactyl-egg-conan-exiles-enhanced.json",
+  "name": "Conan Exiles Enhanced",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "conan_exiles/pterodactyl-egg-conan-exiles-legacy.json",
+  "name": "Conan Exiles",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "core_keeper/egg-core-keeper.json",
+  "name": "Core Keeper",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "core_keeper/egg-pterodactyl-core-keeper.json",
+  "name": "Core Keeper",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "counter_strike/counter_strike_2/egg-pterodactyl-counter--strike2.json",
+  "name": "Counter-Strike 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "counter_strike/counter_strike_source/egg-pterodactyl-counter--strike--source.json",
+  "name": "Counter-Strike: Source",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "craftopia/pterodactyl-egg-craftopia.json",
+  "name": "Craftopia",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "cryofall/egg-cryo-fall.json",
+  "name": "CryoFall",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "cryofall/egg-pterodactyl-cryo-fall.json",
+  "name": "CryoFall",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "cubic_odyssey/egg-cubic-odyssey.json",
+  "name": "Cubic Odyssey",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "cubic_odyssey/pterodactyl-egg-cubic-odyssey.json",
+  "name": "Cubic Odyssey",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dayz/egg-day-z.json",
+  "name": "DayZ",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dayz/egg-pterodactyl-day-z.json",
+  "name": "DayZ",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ddnet/egg-d-d-net.json",
+  "name": "DDNet",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ddnet/egg-pterodactyl-d-d-net.json",
+  "name": "DDNet",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dead_matter/egg-dead-matter.json",
+  "name": "Dead Matter",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dead_matter/egg-pterodactyl-dead-matter.json",
+  "name": "Dead Matter",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dont_starve/egg-don-t-starve-together.json",
+  "name": "Don't Starve Together",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "dont_starve/egg-pterodactyl-don-t-starve-together.json",
+  "name": "Don't Starve Together",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "eco/egg-eco.json",
+  "name": "Eco",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "eco/egg-pterodactyl-eco.json",
+  "name": "Eco",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "empyrion/egg-empyrion--galactic-survival.json",
+  "name": "Empyrion: Galactic Survival",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "empyrion/egg-pterodactyl-empyrion--galactic-survival.json",
+  "name": "Empyrion: Galactic Survival",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "enshrouded/egg-pterodactyl-enshrouded.json",
+  "name": "Enshrouded",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "fof/egg-fof.json",
+  "name": "Fof",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "fof/egg-pterodactyl-fof.json",
+  "name": "Fof",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "foundry/egg-foundry.json",
+  "name": "Foundry",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "foundry/egg-pterodactyl-foundry.json",
+  "name": "Foundry",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "frozen_flame/egg-frozen-flame.json",
+  "name": "Frozen Flame",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "frozen_flame/egg-pterodactyl-frozen-flame.json",
+  "name": "Frozen Flame",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ground_branch/egg-ground-branch.json",
+  "name": "Ground Branch",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "ground_branch/egg-pterodactyl-ground-branch.json",
+  "name": "Ground Branch",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hlds_server/rehlds/egg-custom-re-h-l-d-s-engine-game.json",
+  "name": "Custom ReHLDS Engine Game",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hlds_server/rehlds/egg-pterodactyl-custom-re-h-l-d-s-engine-game.json",
+  "name": "Custom ReHLDS Engine Game",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hlds_server/vanilla/egg-custom-h-l-d-s-engine-game.json",
+  "name": "Custom HLDS Engine Game",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hlds_server/vanilla/egg-pterodactyl-custom-h-l-d-s-engine-game.json",
+  "name": "Custom HLDS Engine Game",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "holdfast/egg-holdfast-na-w.json",
+  "name": "Holdfast NaW",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "holdfast/egg-pterodactyl-holdfast-na-w.json",
+  "name": "Holdfast NaW",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "humanitz/egg-humanit-z.json",
+  "name": "HumanitZ",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "humanitz/egg-pterodactyl-humanit-z.json",
+  "name": "HumanitZ",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hurtworld/egg-hurtworld.json",
+  "name": "Hurtworld",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "hurtworld/egg-pterodactyl-hurtworld.json",
+  "name": "Hurtworld",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "icarus/pterodactyl-egg-icarus.json",
+  "name": "Icarus",
+  "why": "the same as another entry"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "insurgency_sandstorm/egg-insurgency--sandstorm.json",
+  "name": "Insurgency: Sandstorm",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "insurgency_sandstorm/egg-pterodactyl-insurgency--sandstorm.json",
+  "name": "Insurgency: Sandstorm",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "iosoccer/egg-iosoccer-server.json",
+  "name": "Iosoccer server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "iosoccer/egg-pterodactyl-iosoccer-server.json",
+  "name": "Iosoccer server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "killing_floor_2/egg-killing-floor2.json",
+  "name": "Killing Floor 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "killing_floor_2/egg-pterodactyl-killing-floor2.json",
+  "name": "Killing Floor 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "left4dead/egg-left4-dead.json",
+  "name": "Left 4 Dead",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "left4dead/egg-pterodactyl-left4-dead.json",
+  "name": "Left 4 Dead",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "left4dead_2/egg-left4-dead2.json",
+  "name": "Left 4 Dead 2",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "left4dead_2/egg-pterodactyl-left4-dead2.json",
+  "name": "Left 4 Dead 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "longvinter/egg-longvinter.json",
+  "name": "Longvinter",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "longvinter/egg-pterodactyl-longvinter.json",
+  "name": "Longvinter",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "lotr_moria/egg-pterodactyl-lotr-return-to-moria.json",
+  "name": "The Lord of the Rings: Return to Moria",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "lotr_moria/egg-the-lord-of-the-rings-return-to-moria.json",
+  "name": "The Lord of the Rings: Return to Moria",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "midnight_ghost_hunt/egg-midnight-ghost-hunt.json",
+  "name": "Midnight Ghost Hunt",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "midnight_ghost_hunt/egg-pterodactyl-midnight-ghost-hunt.json",
+  "name": "Midnight Ghost Hunt",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "modiverse/egg-modiverse.json",
+  "name": "Modiverse",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "modiverse/egg-pterodactyl-modiverse.json",
+  "name": "Modiverse",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mordhau/egg-mordhau-wine.json",
+  "name": "Mordhau Wine",
+  "why": "the panel refuses it (a variable twice or without rules)"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mordhau/egg-mordhau.json",
+  "name": "Mordhau",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mordhau/egg-pterodactyl-mordhau-wine.json",
+  "name": "Mordhau Wine",
+  "why": "the panel refuses it (a variable twice or without rules)"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mordhau/egg-pterodactyl-mordhau.json",
+  "name": "Mordhau",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mount_blade_II_bannerlord/egg-mount--blade-i-i--bannerlord.json",
+  "name": "Mount & Blade II: Bannerlord",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "mount_blade_II_bannerlord/egg-pterodactyl-mount--blade-i-i--bannerlord.json",
+  "name": "Mount & Blade II: Bannerlord",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "myth_of_empires/egg-myth-of-empires.json",
+  "name": "Myth of Empires",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "myth_of_empires/egg-pterodactyl-myth-of-empires.json",
+  "name": "Myth of Empires",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "necesse/egg-necesse.json",
+  "name": "Necesse",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "necesse/egg-pterodactyl-necesse.json",
+  "name": "Necesse",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "neosvr/egg-neos-v-r.json",
+  "name": "NeosVR",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "neosvr/egg-pterodactyl-neos-v-r.json",
+  "name": "NeosVR",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "night_of_the_dead/egg-night-of-the-dead.json",
+  "name": "Night Of The Dead",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "night_of_the_dead/egg-pterodactyl-night-of-the-dead.json",
+  "name": "Night Of The Dead",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "nightingale/egg-nightingale.json",
+  "name": "Nightingale",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "nightingale/pterodactyl-egg-nightingale.json",
+  "name": "Nightingale",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "nmrih/egg-nmrih.json",
+  "name": "nmrih",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "nmrih/egg-pterodactyl-nmrih.json",
+  "name": "nmrih",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "no_love_lost/egg-no-love-lost.json",
+  "name": "No Love Lost",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "no_love_lost/egg-pterodactyl-no-love-lost.json",
+  "name": "No Love Lost",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "no_one_survived/egg-no-one-survived.json",
+  "name": "No One Survived",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "no_one_survived/egg-pterodactyl-no-one-survived.json",
+  "name": "No One Survived",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "novalife_amboise/egg-nova--life--amboise.json",
+  "name": "Nova-Life: Amboise",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "novalife_amboise/egg-pterodactyl-nova--life--amboise.json",
+  "name": "Nova-Life: Amboise",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "onset/egg-onset.json",
+  "name": "Onset",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "onset/egg-pterodactyl-onset.json",
+  "name": "Onset",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "open_fortress/egg-open-fortress.json",
+  "name": "Open Fortress",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "open_fortress/egg-pterodactyl-open-fortress.json",
+  "name": "Open Fortress",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "operation_harsh_doorstop/egg-operation-harsh-doorstop.json",
+  "name": "Operation Harsh Doorstop",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "operation_harsh_doorstop/egg-pterodactyl-operation-harsh-doorstop.json",
+  "name": "Operation Harsh Doorstop",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "palworld/egg-pterodactyl-palworld-proton.json",
+  "name": "Palworld Proton",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "palworld/egg-pterodactyl-palworld.json",
+  "name": "Palworld",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "pavlov_vr/egg-pavlov-v-r.json",
+  "name": "Pavlov VR",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "pavlov_vr/egg-pterodactyl-pavlov-v-r.json",
+  "name": "Pavlov VR",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "pixark/egg-pix-a-r-k.json",
+  "name": "PixARK",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "pixark/egg-pterodactyl-pix-a-r-k.json",
+  "name": "PixARK",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "plains_of_pain/egg-plains-of-pain.json",
+  "name": "Plains of Pain",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "plains_of_pain/pterodactyl-egg-plains-of-pain.json",
+  "name": "Plains of Pain",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "portal_knights/egg-portal-knights.json",
+  "name": "Portal Knights",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "portal_knights/egg-pterodactyl-portal-knights.json",
+  "name": "Portal Knights",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "post_scriptum/egg-post-scriptum.json",
+  "name": "Post Scriptum",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "post_scriptum/egg-pterodactyl-post-scriptum.json",
+  "name": "Post Scriptum",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "project_zomboid/egg-project-zomboid.json",
+  "name": "Project Zomboid",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "project_zomboid/egg-pterodactyl-project-zomboid.json",
+  "name": "Project Zomboid",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "puck/egg-puck.json",
+  "name": "Puck",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "qanga/egg-q-a-n-g-a.json",
+  "name": "QANGA",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "quake_live/egg-pterodactyl-quake-live.json",
+  "name": "Quake Live",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "quake_live/egg-quake-live.json",
+  "name": "Quake Live",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "resonite/egg-pterodactyl-resonite.json",
+  "name": "Resonite",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "resonite/egg-resonite.json",
+  "name": "Resonite",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rising_world/legacy/egg-pterodactyl-rising-world-java-legacy.json",
+  "name": "Rising World Java Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rising_world/legacy/egg-rising-world-java-legacy.json",
+  "name": "Rising World Java Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rising_world/unity/egg-pterodactyl-rising-world-unity.json",
+  "name": "Rising World Unity",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rising_world/unity/egg-rising-world-unity.json",
+  "name": "Rising World Unity",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "risk_of_rain_2/egg-pterodactyl-risk-of-rain2.json",
+  "name": "Risk of Rain 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "risk_of_rain_2/egg-risk-of-rain2.json",
+  "name": "Risk of Rain 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rust/rust_autowipe/egg-pterodactyl-rust-autowipe.json",
+  "name": "Rust Autowipe",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "rust/rust_staging/egg-pterodactyl-rust-staging.json",
+  "name": "Rust Staging",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "satisfactory/egg-pterodactyl-satisfactory.json",
+  "name": "Satisfactory",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "satisfactory/egg-satisfactory.json",
+  "name": "Satisfactory",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "scpsl/dedicated/egg-pterodactyl-s-c-p--s-l.json",
+  "name": "SCP:SL",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "scpsl/dedicated/egg-s-c-p--s-l.json",
+  "name": "SCP:SL",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "scpsl/exiled/pterodactyl-egg-s-c-p-s-l-exiled.json",
+  "name": "SCP:SL - Exiled",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "smalland_survive_the_wilds/egg-pterodactyl-smalland--survive-the-wilds.json",
+  "name": "Smalland: Survive the Wilds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "smalland_survive_the_wilds/egg-smalland--survive-the-wilds.json",
+  "name": "Smalland: Survive the Wilds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "solace_crafting/egg-pterodactyl-solace-crafting.json",
+  "name": "Solace Crafting",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "solace_crafting/egg-solace-crafting.json",
+  "name": "Solace Crafting",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "soldat/egg-pterodactyl-soldat.json",
+  "name": "Soldat",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "soldat/egg-soldat.json",
+  "name": "Soldat",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "sonsoftheforest/egg-pterodactyl-sons-of-the-forest.json",
+  "name": "Sons Of The Forest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "sonsoftheforest/egg-sons-of-the-forest.json",
+  "name": "Sons Of The Forest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "soulmask/egg-pterodactyl-soulmask.json",
+  "name": "Soulmask",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "sourcecoop/egg-pterodactyl-source-coop.json",
+  "name": "SourceCoop",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "sourcecoop/egg-source-coop.json",
+  "name": "SourceCoop",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "space_engineers/default/egg-pterodactyl-space-engineers.json",
+  "name": "Space Engineers",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "space_engineers/default/egg-space-engineers.json",
+  "name": "Space Engineers",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "space_engineers/torch/egg-pterodactyl-space-engineers--torch-server.json",
+  "name": "Space Engineers - Torch Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "squad/egg-pterodactyl-squad.json",
+  "name": "Squad",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "squad/egg-squad.json",
+  "name": "Squad",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "star_rupture/egg-star-rupture.json",
+  "name": "StarRupture",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "starbound/egg-pterodactyl-starbound.json",
+  "name": "Starbound",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "starbound/egg-starbound.json",
+  "name": "Starbound",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stationeers/stationeers_bepinex/egg-pterodactyl-stationeers--bep-in-ex.json",
+  "name": "Stationeers (BepInEx)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stationeers/stationeers_bepinex/egg-stationeers--bep-in-ex.json",
+  "name": "Stationeers (BepInEx)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stationeers/stationeers_vanilla/egg-pterodactyl-stationeers.json",
+  "name": "Stationeers",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stationeers/stationeers_vanilla/egg-stationeers.json",
+  "name": "Stationeers",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stormworks/egg-pterodactyl-stormworks--build-and-rescue.json",
+  "name": "Stormworks: Build and Rescue",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "stormworks/egg-stormworks--build-and-rescue.json",
+  "name": "Stormworks: Build and Rescue",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "subnautica_nitrox_mod/egg-pterodactyl-subnautica.json",
+  "name": "Subnautica",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "subnautica_nitrox_mod/egg-subnautica.json",
+  "name": "Subnautica",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "svencoop/egg-pterodactyl-sven-co-op.json",
+  "name": "Sven Co-op",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "svencoop/egg-sven-co-op.json",
+  "name": "Sven Co-op",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "swords_'n_Magic_and_Stuff/egg-pterodactyl-swords-n-magic-and-stuff.json",
+  "name": "Swords 'n Magic and Stuff",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "team_fortress_2_classic/egg-pterodactyl-team-fortress2-classic.json",
+  "name": "Team Fortress 2 Classic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "team_fortress_2_classic/egg-team-fortress2-classic.json",
+  "name": "Team Fortress 2 Classic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "terratech_worlds/egg-pterodactyl-terra-tech-worlds.json",
+  "name": "TerraTech Worlds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "terratech_worlds/egg-terra-tech-worlds.json",
+  "name": "TerraTech Worlds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "the_bus/egg-the-bus.json",
+  "name": "The Bus",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "the_forest/egg-pterodactyl-the-forest.json",
+  "name": "The Forest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "the_forest/egg-the-forest.json",
+  "name": "The Forest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "the_isle/evrima/egg-pterodactyl-the-isle.json",
+  "name": "The Isle",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "the_isle/evrima/egg-the-isle.json",
+  "name": "The Isle",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "thefront/egg-pterodactyl-the-front.json",
+  "name": "The Front",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "thefront/egg-the-front.json",
+  "name": "The Front",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "tower_unite/egg-pterodactyl-tower-unite.json",
+  "name": "Tower Unite",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "tower_unite/egg-tower-unite.json",
+  "name": "Tower Unite",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "truck-simulator/american-truck-simulator/egg-american-truck-simulator-dedicated-server.json",
+  "name": "American Truck Simulator Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "truck-simulator/american-truck-simulator/egg-pterodactyl-american-truck-simulator-dedicated-server.json",
+  "name": "American Truck Simulator Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "truck-simulator/euro-truck-simulator2/egg-euro-truck-simulator2-dedicated-server.json",
+  "name": "Euro Truck Simulator 2 Dedicated server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "truck-simulator/euro-truck-simulator2/egg-pterodactyl-euro-truck-simulator2-dedicated-server.json",
+  "name": "Euro Truck Simulator 2 Dedicated server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "unturned/egg-pterodactyl-unturned.json",
+  "name": "Unturned",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "unturned/egg-unturned.json",
+  "name": "Unturned",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "v_rising/v_rising_bepinex/egg-pterodactyl-v-rising-bep-in-ex.json",
+  "name": "V Rising BepInEx",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "v_rising/v_rising_bepinex/egg-v-rising-bep-in-ex.json",
+  "name": "V Rising BepInEx",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "v_rising/v_rising_vanilla/egg-pterodactyl-v-rising.json",
+  "name": "V Rising",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "v_rising/v_rising_vanilla/egg-v-rising.json",
+  "name": "V Rising",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "valheim/valheim_bepinex/egg-pterodactyl-valheim-bep-i-nex.json",
+  "name": "Valheim BepINex",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "valheim/valheim_plus/egg-pterodactyl-valheim-plus-mod.json",
+  "name": "Valheim Plus Mod",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "valheim/valheim_plus/egg-valheim-plus-mod.json",
+  "name": "Valheim Plus Mod",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "valheim/valheim_vanilla/egg-pterodactyl-valheim.json",
+  "name": "Valheim",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "valheim/valheim_vanilla/egg-valheim.json",
+  "name": "Valheim",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "vein/egg-pterodactyl-v-e-i-n.json",
+  "name": "VEIN",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "vein/egg-v-e-i-n.json",
+  "name": "VEIN",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "voyagers_of_nera/egg-voyagers-of-nera.json",
+  "name": "Voyagers of Nera",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "voyagers_of_nera/pterodactyl-egg-voyagers-of-nera.json",
+  "name": "Voyagers of Nera",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "windrose/egg-windrose.json",
+  "name": "Windrose",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "windrose/pterodactyl-egg-windrose.json",
+  "name": "Windrose",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "wurm_unlimited/egg-pterodactyl-wurm-unlimited.json",
+  "name": "Wurm Unlimited",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "wurm_unlimited/egg-wurm-unlimited.json",
+  "name": "Wurm Unlimited",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-steamcmd",
+  "path": "zombie_survival_game_online/egg-zombie-survival-game-online.json",
+  "name": "Zombie Survival Game Online",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/LiteLoader-bedrock/egg-liteloader-bedrock-dedicated-server.json",
+  "name": "Liteloader Bedrock Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/LiteLoader-bedrock/egg-pterodactyl-liteloader-bedrock-dedicated-server.json",
+  "name": "Liteloader Bedrock Dedicated Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/PowerNukkitX/egg-power-nukkit-x.json",
+  "name": "PowerNukkitX",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/PowerNukkitX/egg-pterodactyl-power-nukkit-x.json",
+  "name": "PowerNukkitX",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/bedrock/egg-pterodactyl-vanilla-bedrock-a-r-m64.json",
+  "name": "Vanilla Bedrock ARM64",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/bedrock/egg-pterodactyl-vanilla-bedrock.json",
+  "name": "Vanilla Bedrock",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/bedrock/egg-vanilla-bedrock-a-r-m64.json",
+  "name": "Vanilla Bedrock ARM64",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/bedrock/egg-vanilla-bedrock.json",
+  "name": "Vanilla Bedrock",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/gomint/egg-go-mint.json",
+  "name": "GoMint",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/gomint/egg-pterodactyl-go-mint.json",
+  "name": "GoMint",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/nukkit/egg-nukkit.json",
+  "name": "Nukkit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/nukkit/egg-pterodactyl-nukkit.json",
+  "name": "Nukkit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/pocketmine_mp/egg-pocketmine-m-p.json",
+  "name": "PocketmineMP",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "bedrock/pocketmine_mp/egg-pterodactyl-pocketmine-m-p.json",
+  "name": "PocketmineMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "crossplay/purpur-geysermc-floodgate/egg-pterodactyl-purpur--geyser--floodgate.json",
+  "name": "Purpur-Geyser-Floodgate",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "crossplay/purpur-geysermc-floodgate/egg-purpur--geyser--floodgate.json",
+  "name": "Purpur-Geyser-Floodgate",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/cuberite/egg-cuberite.json",
+  "name": "Cuberite",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/cuberite/egg-pterodactyl-cuberite.json",
+  "name": "Cuberite",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/curseforge/egg-pterodactyl-curse-forge-generic.json",
+  "name": "CurseForge Generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/fabric/egg-pterodactyl-fabric.json",
+  "name": "Fabric",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/feather/egg-feather.json",
+  "name": "Feather",
+  "why": "not in the form the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/folia/egg-folia.json",
+  "name": "Folia",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/folia/egg-pterodactyl-folia.json",
+  "name": "Folia",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/egg-f-t-b-server.json",
+  "name": "FTB Server",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/egg-pterodactyl-f-t-b-server.json",
+  "name": "FTB Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-f-t-b-modpacks-ch-server.json",
+  "name": "FTB-modpacks.ch Server",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-f-t-b-revelation.json",
+  "name": "FTB Revelation",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-feed-the-beast.json",
+  "name": "Feed the Beast",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-pterodactyl-f-t-b-modpacks-ch-server.json",
+  "name": "FTB-modpacks.ch Server",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-pterodactyl-f-t-b-revelation.json",
+  "name": "FTB Revelation",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ftb/outdated/egg-pterodactyl-feed-the-beast.json",
+  "name": "Feed the Beast",
+  "why": "marked outdated by its collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/glowstone/egg-glowstone.json",
+  "name": "Glowstone",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/glowstone/egg-pterodactyl-glowstone.json",
+  "name": "Glowstone",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/ketting/egg-ketting.json",
+  "name": "Ketting",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/krypton/egg-krypton.json",
+  "name": "Krypton",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/krypton/egg-pterodactyl-krypton.json",
+  "name": "Krypton",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/limbo/egg-limbo.json",
+  "name": "Limbo",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/limbo/egg-pterodactyl-limbo.json",
+  "name": "Limbo",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/magma/egg-magma.json",
+  "name": "Magma",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/magma/egg-pterodactyl-magma.json",
+  "name": "Magma",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/modrinth/egg-modrinth-generic.json",
+  "name": "Modrinth Generic",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/modrinth/egg-pterodactyl-modrinth-generic.json",
+  "name": "Modrinth Generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/mohist/egg-pterodactyl-mohist.json",
+  "name": "MohistMC",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/nanolimbo/egg-nano-limbo.json",
+  "name": "NanoLimbo",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/nanolimbo/egg-pterodactyl-nano-limbo.json",
+  "name": "NanoLimbo",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/neoforge/egg-neo-forge.json",
+  "name": "NeoForge",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/neoforge/egg-pterodactyl-neo-forge.json",
+  "name": "NeoForge",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/paper/pterodactyl-egg-paper.json",
+  "name": "Paper",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/purpur/egg-pterodactyl-purpur.json",
+  "name": "Purpur",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/quilt/egg-pterodactyl-quilt.json",
+  "name": "Quilt",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/spigot/egg-pterodactyl-spigot.json",
+  "name": "Spigot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/spongeforge/egg-pterodactyl-sponge-forge.json",
+  "name": "SpongeForge",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/spongeforge/egg-sponge-forge.json",
+  "name": "SpongeForge",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/Tekkit-2/egg-pterodactyl-tekkit2.json",
+  "name": "Tekkit 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/Tekkit-2/egg-tekkit2.json",
+  "name": "Tekkit 2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/Tekkit/egg-pterodactyl-tekkit.json",
+  "name": "Tekkit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/Tekkit/egg-tekkit.json",
+  "name": "Tekkit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/attack-of-the-bteam/egg-attack-of-the-b--team.json",
+  "name": "Attack of the B-Team",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/attack-of-the-bteam/egg-pterodactyl-attack-of-the-b--team.json",
+  "name": "Attack of the B-Team",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/blightfall/egg-blightfall.json",
+  "name": "Blightfall",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/blightfall/egg-pterodactyl-blightfall.json",
+  "name": "Blightfall",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/hexxit/egg-hexxit.json",
+  "name": "Hexxit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/hexxit/egg-pterodactyl-hexxit.json",
+  "name": "Hexxit",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-classic/egg-pterodactyl-tekkit-classic.json",
+  "name": "Tekkit Classic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-classic/egg-tekkit-classic.json",
+  "name": "Tekkit Classic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-legends/egg-pterodactyl-tekkit-legends.json",
+  "name": "Tekkit Legends",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-legends/egg-tekkit-legends.json",
+  "name": "Tekkit Legends",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-smp/egg-pterodactyl-tekkit-smp.json",
+  "name": "Tekkit SMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/tekkit-smp/egg-tekkit-smp.json",
+  "name": "Tekkit SMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/the-1-12-2-pack/egg-pterodactyl-the1-12-2-pack.json",
+  "name": "The 1.12.2 Pack",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/the-1-12-2-pack/egg-the1-12-2-pack.json",
+  "name": "The 1.12.2 Pack",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/the-1-7-10-pack/egg-pterodactyl-the1-7-10-pack.json",
+  "name": "The 1.7.10 Pack",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/technic/the-1-7-10-pack/egg-the1-7-10-pack.json",
+  "name": "The 1.7.10 Pack",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/vanillacord/egg-pterodactyl-vanilla-cord.json",
+  "name": "VanillaCord",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "java/vanillacord/egg-vanilla-cord.json",
+  "name": "VanillaCord",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/bedrock/waterdog_pe/egg-pterodactyl-waterdog-p-e.json",
+  "name": "Waterdog PE",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/bedrock/waterdog_pe/egg-waterdog-p-e.json",
+  "name": "Waterdog PE",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/cross_platform/waterdog/egg-waterdog.json",
+  "name": "Waterdog",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/alwaysauth/egg-always-auth.json",
+  "name": "Always Auth",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/alwaysauth/egg-pterodactyl-always-auth.json",
+  "name": "Always Auth",
+  "why": "the panel refuses it (a variable twice or without rules)"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/travertine/egg-pterodactyl-travertine.json",
+  "name": "Travertine",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/travertine/egg-travertine.json",
+  "name": "Travertine",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/velocity/egg-pterodactyl-velocity.json",
+  "name": "Velocity",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/velocity/egg-velocity.json",
+  "name": "Velocity",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/viaaas/egg-pterodactyl-v-i-aaa-s.json",
+  "name": "VIAaaS",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/viaaas/egg-v-i-aaa-s.json",
+  "name": "VIAaaS",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/viaproxy/egg-via-proxy.json",
+  "name": "ViaProxy",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/java/waterfall/egg-pterodactyl-waterfall.json",
+  "name": "Waterfall",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "OneHourOneLife/pelican-egg-one-hour-one-life.json",
+  "name": "One Hour One Life",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "SuperTuxKart/egg-pterodactyl-super-tux-kart.json",
+  "name": "SuperTuxKart",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "SuperTuxKart/egg-super-tux-kart.json",
+  "name": "SuperTuxKart",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "among_us/bettercrewlink_server/egg-better-crewlink-server.json",
+  "name": "BetterCrewlink Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "among_us/bettercrewlink_server/egg-pterodactyl-better-crewlink-server.json",
+  "name": "BetterCrewlink Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "among_us/crewlink_server/egg-pterodactyl-crewlink-server.json",
+  "name": "Crewlink server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "among_us/impostor_server/egg-among-us--impostor-server.json",
+  "name": "Among Us - Impostor Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "among_us/impostor_server/egg-pterodactyl-among-us--impostor-server.json",
+  "name": "Among Us - Impostor Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "archean/egg-archean.json",
+  "name": "Archean",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "archean/egg-pterodactyl-archean.json",
+  "name": "Archean",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "beamng/beammp/egg-beam-m-p-servers.json",
+  "name": "BeamMP Servers",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "beamng/beammp/egg-pterodactyl-beam-m-p-servers.json",
+  "name": "BeamMP Servers",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "beamng/kissmp/egg-kiss-m-p-server.json",
+  "name": "KissMP Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "beamng/kissmp/egg-pterodactyl-kiss-m-p-server.json",
+  "name": "KissMP Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "classicube/mcgalaxy/egg-classi-cube--m-g-c.json",
+  "name": "ClassiCube(MGC)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "classicube/mcgalaxy/egg-pterodactyl-classi-cube--m-g-c.json",
+  "name": "ClassiCube(MGC)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "clone_hero/egg-clone-hero.json",
+  "name": "Clone Hero",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "clone_hero/egg-pterodactyl-clone-hero.json",
+  "name": "Clone Hero",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cs2d/egg-c-s2-d.json",
+  "name": "CS2D",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cs2d/egg-pterodactyl-c-s2-d.json",
+  "name": "CS2D",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cubeengine/assaultcube/egg-assault-cube.json",
+  "name": "AssaultCube",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cubeengine/assaultcube/egg-pterodactyl-assault-cube.json",
+  "name": "AssaultCube",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cubeengine/cube2/egg-cube2--sauerbraten.json",
+  "name": "Cube 2: Sauerbraten",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "cubeengine/cube2/egg-pterodactyl-cube2--sauerbraten.json",
+  "name": "Cube 2: Sauerbraten",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "daggerfall_online/egg-daggerfall-online.json",
+  "name": "Daggerfall Online",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ddracenetwork/egg-d-d-race-network.json",
+  "name": "DDRaceNetwork",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ddracenetwork/egg-pterodactyl-d-d-race-network.json",
+  "name": "DDRaceNetwork",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "doom/zandronum/egg-pterodactyl-zandronum.json",
+  "name": "Zandronum",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "doom/zandronum/egg-zandronum.json",
+  "name": "Zandronum",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "eft/sit/egg-pterodactyl-stay-in-tarkov.json",
+  "name": "Stay In Tarkov",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "eft/sit/egg-stay-in-tarkov.json",
+  "name": "Stay In Tarkov",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "eft/spt/egg-single-player-tarkov.json",
+  "name": "Single Player Tarkov",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/clusterio/egg-clusterio.json",
+  "name": "Clusterio",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/clusterio/egg-pterodactyl-clusterio.json",
+  "name": "Clusterio",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/factorio-modupdate/egg-factorio--mod-update.json",
+  "name": "Factorio-ModUpdate",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/factorio-modupdate/egg-pterodactyl-factorio--mod-update.json",
+  "name": "Factorio-ModUpdate",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/factorio/egg-factorio-a-r-m64.json",
+  "name": "Factorio ARM64",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/factorio/egg-pterodactyl-factorio-a-r-m64.json",
+  "name": "Factorio ARM64",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "factorio/factorio/egg-pterodactyl-factorio.json",
+  "name": "Factorio",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "foundry_vtt/egg-foundry-v-t-t.json",
+  "name": "Foundry VTT",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "foundry_vtt/egg-pterodactyl-foundry-v-t-t.json",
+  "name": "Foundry VTT",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ftl_tachyon/egg-pterodactyl-tachyon.json",
+  "name": "Tachyon",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ftl_tachyon/egg-tachyon.json",
+  "name": "Tachyon",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/altv/egg-alt--v.json",
+  "name": "alt:V",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/altv/egg-pterodactyl-alt--v.json",
+  "name": "alt:V",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/fivem/egg-five-m.json",
+  "name": "FiveM",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/fivem/egg-pterodactyl-five-m.json",
+  "name": "FiveM",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/gtac/egg-grand-theft-auto-connected.json",
+  "name": "Grand Theft Auto Connected",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/gtac/egg-pterodactyl-grand-theft-auto-connected.json",
+  "name": "Grand Theft Auto Connected",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/mtasa/egg-multi-theft-auto.json",
+  "name": "Multi Theft Auto",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/mtasa/egg-pterodactyl-multi-theft-auto.json",
+  "name": "Multi Theft Auto",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/openmp/egg-open-m-p.json",
+  "name": "OpenMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/openmp/egg-pterodactyl-open-m-p.json",
+  "name": "OpenMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/ragecoop/egg-pterodactyl-rage-c-o-o-p.json",
+  "name": "RageCOOP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/ragecoop/egg-rage-c-o-o-p.json",
+  "name": "RageCOOP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/ragemp/egg-pterodactyl-rage--m-p.json",
+  "name": "Rage.MP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/ragemp/egg-rage--m-p.json",
+  "name": "Rage.MP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/samp/egg-pterodactyl-s-a--m-p.json",
+  "name": "SA-MP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "gta/samp/egg-s-a--m-p.json",
+  "name": "SA-MP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "hogwarp/egg-hogwarp.json",
+  "name": "Hogwarp",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "hogwarp/egg-pterodactyl-hogwarp.json",
+  "name": "Hogwarp",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "hytale/pterodactyl-egg-hytale.json",
+  "name": "Hytale",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ksp/egg-k-s-p-d-m-p.json",
+  "name": "KSP DMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "ksp/egg-pterodactyl-k-s-p-d-m-p.json",
+  "name": "KSP DMP",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "leaguesandbox/egg-league-sandbox.json",
+  "name": "LeagueSandbox",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "leaguesandbox/egg-pterodactyl-league-sandbox.json",
+  "name": "LeagueSandbox",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "losangelescrimes/egg-l-a-c--online-public-server.json",
+  "name": "LAC-Online Public Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "losangelescrimes/egg-pterodactyl-l-a-c--online-public-server.json",
+  "name": "LAC-Online Public Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "mindustry/egg-mindustry.json",
+  "name": "Mindustry",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "mindustry/egg-pterodactyl-mindustry.json",
+  "name": "Mindustry",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "minetest/egg-minetest.json",
+  "name": "Minetest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "minetest/egg-pterodactyl-minetest.json",
+  "name": "Minetest",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "mohaa/egg-mohaa.json",
+  "name": "mohaa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "mohaa/egg-pterodactyl-mohaa.json",
+  "name": "mohaa",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "nazi_zombies_portable/egg-nazi-zombies-portable.json",
+  "name": "Nazi Zombies: Portable",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "nazi_zombies_portable/egg-pterodactyl-nazi-zombies--portable.json",
+  "name": "Nazi Zombies: Portable",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "neverwinter_nights_ee/egg-neverwinter-nights--enhanced-edition.json",
+  "name": "Neverwinter Nights: Enhanced Edition",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "neverwinter_nights_ee/egg-pterodactyl-neverwinter-nights--enhanced-edition.json",
+  "name": "Neverwinter Nights: Enhanced Edition",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openarena/egg-open-arena.json",
+  "name": "OpenArena",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openarena/egg-pterodactyl-open-arena.json",
+  "name": "OpenArena",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openra/openra_dune2000/egg-open-r-a--dune2000.json",
+  "name": "OpenRA - Dune2000",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openra/openra_dune2000/egg-pterodactyl-open-r-a--dune2000.json",
+  "name": "OpenRA - Dune2000",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openra/openra_red_alert/egg-pterodactyl-open-r-a.json",
+  "name": "OpenRA",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openra/openra_tiberian_dawn/egg-open-r-a--tiberian-dawn.json",
+  "name": "OpenRA - Tiberian Dawn",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openra/openra_tiberian_dawn/egg-pterodactyl-open-r-a--tiberian-dawn.json",
+  "name": "OpenRA - Tiberian Dawn",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openrct2/egg-pterodactyl-open-r-c-t2.json",
+  "name": "OpenRCT2",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "openttd/egg-open-t-t-d-server.json",
+  "name": "OpenTTD",
+  "why": "the panel refuses it (a variable twice or without rules)"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "path_of_titans/egg-path-of-titans.json",
+  "name": "Path Of Titans",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "path_of_titans/egg-pterodactyl-path-of-titans.json",
+  "name": "Path Of Titans",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rdr/redm/egg-pterodactyl-red-m.json",
+  "name": "RedM",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rdr/redm/egg-red-m.json",
+  "name": "RedM",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rimworld/open_world/egg-pterodactyl-rimworld--open-world.json",
+  "name": "Rimworld: Open World",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rimworld/open_world/egg-rimworld--open-world.json",
+  "name": "Rimworld: Open World",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rimworld/together/egg-pterodactyl-rimworld-together.json",
+  "name": "Rimworld Together",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "rimworld/together/egg-rimworld-together.json",
+  "name": "Rimworld Together",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "skyrim_together/egg-pterodactyl-skyrim-together.json",
+  "name": "SkyrimTogether",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "skyrim_together/egg-skyrim-together.json",
+  "name": "SkyrimTogether",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "spacestation_14/egg-pterodactyl-spacestation14.json",
+  "name": "Space Station 14",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "spacestation_14/egg-spacestation14.json",
+  "name": "Space Station 14",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "starmade/egg-pterodactyl-starmade.json",
+  "name": "starmade",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "starmade/egg-starmade.json",
+  "name": "starmade",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "teeworlds/egg-pterodactyl-teeworlds.json",
+  "name": "Teeworlds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "teeworlds/egg-teeworlds.json",
+  "name": "Teeworlds",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tmodloader/egg-pterodactyl-t-modloader.json",
+  "name": "tModloader",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tmodloader/egg-t-modloader.json",
+  "name": "tModloader",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tshock/egg-pterodactyl-tshock-legacy.json",
+  "name": "tshock legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tshock/egg-pterodactyl-tshock.json",
+  "name": "tshock",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tshock/egg-tshock-legacy.json",
+  "name": "tshock legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/tshock/egg-tshock.json",
+  "name": "tshock",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/vanilla/egg-pterodactyl-terraria-vanilla.json",
+  "name": "Terraria Vanilla",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "terraria/vanilla/egg-terraria-vanilla.json",
+  "name": "Terraria Vanilla",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "thebattleforwesnoth/egg-the-battle-for-wesnoth.json",
+  "name": "The Battle for Wesnoth",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "trackmania2020/egg-trackmania2020.json",
+  "name": "Trackmania (2020)",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "urbanterror/egg-pterodactyl-urban-terror.json",
+  "name": "Urban Terror",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "urbanterror/egg-urban-terror.json",
+  "name": "Urban Terror",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "veloren/egg-pterodactyl-veloren.json",
+  "name": "Veloren",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "veloren/egg-veloren.json",
+  "name": "Veloren",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "vintage_story/egg-pterodactyl-vintage-story.json",
+  "name": "Vintage Story",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "vintage_story/egg-vintage-story.json",
+  "name": "Vintage Story",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "wine/generic/egg-pterodactyl-wine-generic.json",
+  "name": "Wine Generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "wine/generic/egg-wine-generic.json",
+  "name": "Wine Generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "wolfenstein_enemy_territory/etlegacy/egg-e-t-legacy.json",
+  "name": "ET Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "wolfenstein_enemy_territory/etlegacy/egg-pterodactyl-e-t-legacy.json",
+  "name": "ET Legacy",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "xonotic/egg-pterodactyl-xonotic.json",
+  "name": "Xonotic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/games-standalone",
+  "path": "xonotic/egg-xonotic.json",
+  "name": "Xonotic",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/voice",
+  "path": "teamspeak/ts3/arm64/egg-pterodactyl-teamspeak3-arm64.json",
+  "name": "TeamSpeak 3 (ARM64)",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/voice",
+  "path": "teamspeak/ts3_manager/egg-pterodactyl-ts3-manager.json",
+  "name": "TS3 Manager",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "bun/egg-pterodactyl-bun.json",
+  "name": "Bun",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "c#/egg-pterodactyl-generic-c.json",
+  "name": "Generic C#",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "dart/egg-pterodactyl-dart-generic.json",
+  "name": "Dart generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "deno/egg-pterodactyl-deno-generic.json",
+  "name": "Deno Generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "elixir/egg-pterodactyl-elixir.json",
+  "name": "Elixir",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "golang/egg-pterodactyl-golang-generic.json",
+  "name": "golang generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "java/egg-pterodactyl-java-generic.json",
+  "name": "Java generic",
+  "why": "the same as another entry"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "lua/luvit/egg-pterodactyl-luvit-generic.json",
+  "name": "Luvit generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "nodejs/egg-pterodactyl-nodejs-generic.json",
+  "name": "Node.js generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "nodemon/egg-pterodactyl-nodemon.json",
+  "name": "Nodemon",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "python/egg-pterodactyl-python-generic.json",
+  "name": "Python generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/generic",
+  "path": "rust/egg-pterodactyl-rust-generic.json",
+  "name": "Rust generic",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/aoede/egg-pterodactyl-aoede.json",
+  "name": "Aoede",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/bastion/egg-pterodactyl-bastion.json",
+  "name": "Bastion",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/corpbot/egg-pterodactyl-corp-bot.json",
+  "name": "CorpBot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/dynamica/egg-pterodactyl-dynamica.json",
+  "name": "Dynamica",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/fragbot/egg-pterodactyl-fragbot.json",
+  "name": "fragbot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/game-server-watcher/egg-pterodactyl-game-server-watcher.json",
+  "name": "Game Server Watcher",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/jmusicbot/egg-pterodactyl-j-music-bot.json",
+  "name": "JMusicBot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/muse/egg-pterodactyl-muse.json",
+  "name": "Muse",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/parkertron/egg-pterodactyl-parkertron.json",
+  "name": "parkertron",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/pixelbot/egg-pterodactyl-pixel-bot.json",
+  "name": "pixel-bot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/redbot/egg-pterodactyl-red.json",
+  "name": "Red",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/ree6/egg-pterodactyl-ree6.json",
+  "name": "Ree6",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/sinusbot/egg-pterodactyl-sinusbot.json",
+  "name": "Sinusbot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/voicetwine/egg-voicetwine.json",
+  "name": "VoiceTwine",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "other/bigbrotherbot/egg-pterodactyl-big-brother-bot.json",
+  "name": "Big Brother Bot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "teamspeak3/jts3servermod/egg-pterodactyl-j-t-s3-server-mod.json",
+  "name": "JTS3ServerMod",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "twitch/phantombot/egg-pterodactyl-phantom-bot.json",
+  "name": "PhantomBot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "twitch/sogebot/egg-pterodactyl-soge-bot.json",
+  "name": "SogeBot",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "5e-tools/egg-pterodactyl-5e-tools.json",
+  "name": "5e Tools",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "code-server/egg-pterodactyl-code-server.json",
+  "name": "Code-Server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "elasticsearch/egg-pterodactyl-elasticsearch.json",
+  "name": "Elasticsearch",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "foldingathome/egg-pterodactyl-folding-home.json",
+  "name": "Folding@Home",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "forgejo/egg-pterodactyl-forgejo.json",
+  "name": "Forgejo",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "gitea/egg-pterodactyl-gitea.json",
+  "name": "Gitea",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "grafana/egg-pterodactyl-grafana.json",
+  "name": "Grafana",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "haste-server/egg-haste-server.json",
+  "name": "haste-server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "haste-server/egg-pterodactyl-haste-server.json",
+  "name": "haste-server",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "languagetool/egg-pterodactyl-language-tool.json",
+  "name": "LanguageTool",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "lavalink/egg-pterodactyl-lavalink.json",
+  "name": "Lavalink",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "meilisearch/egg-pterodactyl-meilisearch.json",
+  "name": "Meilisearch",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "owncast/egg-pterodactyl-owncastonline.json",
+  "name": "Owncast.online",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "rabbitmq/egg-pterodactyl-rabbit-m-q.json",
+  "name": "RabbitMQ",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "rathole/egg-pterodactyl-rathole.json",
+  "name": "Rathole",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "reposilite/egg-pterodactyl-reposilite.json",
+  "name": "Reposilite",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "uptime-kuma/egg-pterodactyl-uptime-kuma.json",
+  "name": "Uptime Kuma",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/software",
+  "path": "yarr/egg-pterodactyl-yarr.json",
+  "name": "Yarr",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "nosql/mongodb/egg-mongo-d-b.json",
+  "name": "MongoDB",
+  "why": "the same as another entry"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "nosql/mongodb/egg-mongo-d-b7.json",
+  "name": "MongoDB 7",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "nosql/rethinkdb/egg-rethinkdb.json",
+  "name": "rethinkdb",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "redis/redis-5/egg-redis-5.json",
+  "name": "Redis-5",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "redis/redis-6/egg-redis-6.json",
+  "name": "Redis-6",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "redis/redis-7/egg-redis-7.json",
+  "name": "Redis-7",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "sql/mariadb/egg-maria-d-b10-3.json",
+  "name": "MariaDB 10.3",
+  "why": "the same as another entry"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "sql/mariadb/egg-maria-d-b114.json",
+  "name": "MariaDB 11.4",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "sql/mariadb/egg-maria-d-b115.json",
+  "name": "MariaDB 11.5",
+  "why": "not a format the panel reads"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "sql/postgres/egg-postgres14.json",
+  "name": "Postgres 14",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/database",
+  "path": "sql/postgres/egg-postgres16.json",
+  "name": "Postgres 16",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/storage",
+  "path": "minio/egg-pterodactyl-minio-s3.json",
+  "name": "Minio S3",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/storage",
+  "path": "sftp_storage_share/egg-pterodactyl-sftp-storage-share.json",
+  "name": "SFTP Storage Share",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/monitoring",
+  "path": "loki/egg-pterodactyl-loki.json",
+  "name": "Loki",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pelican-eggs/monitoring",
+  "path": "prometheus/egg-pterodactyl-prometheus.json",
+  "name": "Prometheus",
+  "why": "already there from the first collection"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "League Sandbox/egg-league-sandbox.json",
+  "name": "LeagueSandbox",
+  "why": "its container image is not in the registry"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/atlbot/egg-pterodactyl-a-t-l-bot.json",
+  "name": "ATLBot",
+  "why": "its container image is not in the registry"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "cod/iw4x/egg-iw4x-mw2.json",
+  "name": "IW4x",
+  "why": "a file its installation needs is gone: https://github.com/iw4x/launcher/releases/latest/download/iw4x-launcher-x86_64-unknown-linux-gnu.tar.gz"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/bedrock/LiteLoader-bedrock/egg-LiteLoader-bedrock.json",
+  "name": "Liteloader Bedrock Dedicated Server",
+  "why": "a file its installation needs is gone: https://io.ivampiresp.com/d/Software/MCServer/BDS/LiteLoader/lae-ll-launcher"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/bedrock/PowerNukkitX/egg-powernukkitx.json",
+  "name": "PowerNukkitX",
+  "why": "a file its installation needs is gone: https://github.com/PowerNukkitX/PNX-CLI/releases/download/0.1.6/PNX-CLI-Linux-x86.zip, https://raw.githubusercontent.com/PowerNukkitX/PowerNukkitX/master/src/main/resources/default-nukkit.yml"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/bedrock/pocketmine_mp/egg-pocketmine-m-p.json",
+  "name": "PocketmineMP",
+  "why": "a file its installation needs is gone: https://raw.githubusercontent.com/pmmp/PHP-Binaries/latest/compile.sh"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/proxy/bedrock/waterdog_pe/egg-waterdog-p-e.json",
+  "name": "Waterdog PE",
+  "why": "a file its installation needs is gone: https://jenkins.waterdog.dev/job/Waterdog/job/WaterdogPE/job/release/lastSuccessfulBuild/artifact/target/Waterdog.jar"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "modiverse/egg-modiverse.json",
+  "name": "Modiverse",
+  "why": "a file its installation needs is gone: https://github.com//ptero-eggs/game-eggs/raw/master/steamcmd_servers/modiverse/ServerConfiguration.json"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "mount_blade_II_bannerlord/egg-mount--blade-i-i--bannerlord.json",
+  "name": "Mount & Blade II: Bannerlord",
+  "why": "a file its installation needs is gone: https://pteropaste.com/z67k16z608ty"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "open_fortress/egg-open-fortress.json",
+  "name": "Open Fortress",
+  "why": "a file its installation needs is gone: https://beans.adastral.net/beans"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "portal_knights/egg-portal-knights.json",
+  "name": "Portal Knights",
+  "why": "a file its installation needs is gone: https://pteropaste.com/f8p6yx0yj07d"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "sunkenland/egg-sunkenland.json",
+  "name": "Sunkenland",
+  "why": "a file its installation needs is gone: https://github.com/Ptero-Eggs/game-eggs/sunkenland"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "team_fortress_2_classic/egg-team-fortress-2-classic.json",
+  "name": "Team Fortress 2 Classic",
+  "why": "a file its installation needs is gone: https://wiki.tf2classic.com/kachemak/versions.json"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "vein/egg-v-e-i-n.json",
+  "name": "VEIN",
+  "why": "a file its installation needs is gone: https://pteropaste.com/lt75qughcmfj"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "haste-server/egg-haste-server.json",
+  "name": "haste-server",
+  "why": "a file its installation needs is gone: https://github.com/toptal/haste-server"
+ },
+ {
+  "source": "pelican-eggs/minecraft",
+  "path": "proxy/cross_platform/waterdog/egg-pterodactyl-waterdog.json",
+  "name": "Waterdog",
+  "why": "a file its installation needs is gone: https://jenkins.waterdog.dev/job/Waterdog/job/Waterdog/job/master-zlib/lastSuccessfulBuild/artifact/Waterfall-Proxy/bootstrap/target/Waterdog.jar"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "minecraft/java/technic/hexxit/egg-hexxit.json",
+  "name": "Hexxit",
+  "why": "a file its installation needs is gone: https://servers.technicpack.net/Technic/servers/hexxit/Hexxit_Server_v1.0.11.zip"
+ },
+ {
+  "source": "pterodactyl/game-eggs",
+  "path": "hogwarp/egg-hogwarp.json",
+  "name": "Hogwarp",
+  "why": "a file its installation needs is gone: https://cdn.discordapp.com/attachments/1076580539751993444/1118295980597575810/Server.zip"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/aoede/egg-aoede.json",
+  "name": "Aoede",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/bastion/egg-bastion.json",
+  "name": "Bastion",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/corpbot/egg-corp-bot.json",
+  "name": "CorpBot",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/dynamica/egg-dynamica.json",
+  "name": "Dynamica",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/fragbot/egg-fragbot.json",
+  "name": "fragbot",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/game-server-watcher/egg-game-server-watcher.json",
+  "name": "Game Server Watcher",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/jmusicbot/egg-j-music-bot.json",
+  "name": "JMusicBot",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/muse/egg-muse.json",
+  "name": "Muse",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/parkertron/egg-parkertron.json",
+  "name": "parkertron",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/pixelbot/egg-pixel-bot.json",
+  "name": "pixel-bot",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/redbot/egg-red.json",
+  "name": "Red",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/ree6/egg-ree6.json",
+  "name": "Ree6",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "bots/discord/sinusbot/egg-sinusbot.json",
+  "name": "Sinusbot",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pelican-eggs/chatbots",
+  "path": "discord/voicetwine/egg-pterodactyl-voicetwine.json",
+  "name": "VoiceTwine",
+  "why": "made for another chat service; the Zrzur Bot egg is offered instead"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "rabbitmq/egg-rabbit-m-q.json",
+  "name": "RabbitMQ",
+  "why": "started by us: the newest version needs a newer Erlang than the egg offers"
+ },
+ {
+  "source": "pterodactyl/application-eggs",
+  "path": "uptime-kuma/egg-uptime-kuma.json",
+  "name": "Uptime Kuma",
+  "why": "started by us: the newest version needs a newer Node.js than the egg offers"
+ }
+]

@@ -1,0 +1,65 @@
+/* Your classes start with librx: so they never touch the panel's. The colours are the panel's, so every theme fits. */
+@import 'tailwindcss/theme.css' layer(theme) prefix(librx);
+@import 'tailwindcss/utilities.css' layer(utilities) prefix(librx);
+@import '@pterodactyl/sdk/theme.css';
+@source './**/*.{ts,tsx}';
+
+/* The panel's quiet colour is hard to read on its cards. Mixed with the colour of the text it reaches 4.5 to 1, dark and light. */
+.librx-root, .librx-dialog { --librx-quiet: color-mix(in oklab, var(--muted-foreground) 25%, var(--foreground)); }
+.librx-root *, .librx-dialog * { text-transform: none; letter-spacing: normal; }
+.librx-quiet, .librx-root [data-part='description'], .librx-dialog [data-part='description'] { color: var(--librx-quiet); }
+.librx-error { color: color-mix(in oklab, var(--destructive) 65%, var(--foreground)); }
+
+/* The drawings are pictures of our own, the same in every theme. */
+.librx-art { display: block; width: 100%; }
+
+.librx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.librx-card { display: flex; flex-direction: column; width: 100%; text-align: start; overflow: hidden; border: 1px solid var(--border); border-radius: 10px; background: var(--card); color: var(--card-foreground); cursor: pointer; transition: border-color 140ms, transform 140ms; content-visibility: auto; contain-intrinsic-size: auto 14rem; }
+.librx-card:hover { border-color: var(--muted-foreground); transform: translateY(-2px); }
+.librx-card:active { transform: scale(0.985); }
+.librx-card .librx-art { height: 6rem; }
+
+.librx-chip { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 40px; padding-inline: 14px; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--foreground); font-size: 14px; cursor: pointer; white-space: nowrap; transition: border-color 140ms, transform 140ms; }
+.librx-chip:hover { border-color: var(--muted-foreground); }
+.librx-chip[aria-pressed='true'] { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+.librx-chip:active { transform: scale(0.97); }
+.librx-card:focus-visible, .librx-chip:focus-visible, .librx-link:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+
+.librx-dot { display: inline-block; flex: none; width: 8px; height: 8px; border-radius: 4px; background: var(--muted-foreground); }
+.librx-dot-added, .librx-dot-yes { background: var(--success); }
+.librx-dot-update, .librx-dot-warn, .librx-dot-no { background: var(--warning); }
+.librx-dot-there { background: var(--primary); }
+
+.librx-link { min-height: 40px; display: inline-flex; align-items: center; cursor: pointer; color: var(--foreground); text-decoration: underline; text-decoration-color: var(--muted-foreground); text-underline-offset: 3px; }
+summary.librx-link { list-style: none; }
+summary.librx-link::-webkit-details-marker { display: none; }
+
+.librx-pre { max-height: 14rem; overflow: auto; border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; font-size: 12px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; direction: ltr; text-align: left; }
+.librx-check { border: 1px solid var(--border); border-radius: 8px; padding: 0.75rem; transition: border-color 140ms; }
+.librx-check:has([aria-checked='true']) { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+
+.librx-rise { animation: librx-rise 180ms ease-out; }
+@keyframes librx-rise { from { opacity: 0; transform: translateY(6px); } }
+@media (prefers-reduced-motion: reduce) {
+    .librx-rise { animation: none; }
+    .librx-card, .librx-chip, .librx-check { transition: none; }
+    .librx-card:hover, .librx-card:active, .librx-chip:active { transform: none; }
+}
+
+/* The close sign of a dialog stands by itself, without a tile. */
+[data-ui='dialog']:has(.librx-dialog) [data-part='close'] button {
+    min-width: 2.5rem;
+    min-height: 2.5rem;
+    border-color: transparent !important;
+    background: var(--card) !important;
+    box-shadow: none !important;
+}
+
+/* The kinds of a game */
+.librx-kind { display: flex; flex-direction: column; gap: 0.25rem; width: 100%; min-height: 40px; padding: 0.75rem; text-align: start; border: 1px solid var(--border); border-radius: 8px; background: transparent; color: var(--foreground); cursor: pointer; transition: border-color 140ms, transform 140ms; }
+.librx-kind:hover { border-color: var(--muted-foreground); }
+.librx-kind:active { transform: scale(0.99); }
+.librx-kind:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; }
+.librx-kind-first { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+.librx-best { color: color-mix(in oklab, var(--primary) 55%, var(--foreground)); }
+[data-ui='dialog']:has(.librx-dialog) [data-part='close'] button:hover { color: var(--foreground); }

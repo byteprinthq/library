@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+
+# The eggs and licences are kept byte for byte: their SHA-256 is checked.
+catalog/** -text

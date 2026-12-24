@@ -1,0 +1,31 @@
+{
+    "_comment": "Written for Game Library by Zrzur, MIT.",
+    "meta": {
+        "version": "PTDL_v2",
+        "update_url": null
+    },
+    "exported_at": "2026-12-23T00:00:00+00:00",
+    "name": "Static website (Python)",
+    "author": "eggs@zrzur.com",
+    "description": "Serves the files in the folder public over plain http, with the web server that comes with Python. For a public site put a proxy with https in front.",
+    "features": [],
+    "docker_images": {
+        "Python 3.12": "ghcr.io/pterodactyl/yolks:python_3.12"
+    },
+    "file_denylist": [],
+    "startup": "python3 -u -m http.server {{SERVER_PORT}} --bind 0.0.0.0 --directory public",
+    "config": {
+        "files": "{}",
+        "startup": "{\"done\": \"Serving HTTP\"}",
+        "logs": "{}",
+        "stop": "^C"
+    },
+    "scripts": {
+        "installation": {
+            "script": "#!/bin/ash\nmkdir -p /mnt/server/public\ncd /mnt/server/public\n[ -f index.html ] || cat > index.html <<'PAGE'\n<!doctype html>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width\">\n<title>It works</title>\n<h1>It works</h1>\n<p>Put your files into the folder \"public\" and they are served from here.</p>\nPAGE\n",
+            "container": "ghcr.io/pterodactyl/installers:alpine",
+            "entrypoint": "ash"
+        }
+    },
+    "variables": []
+}

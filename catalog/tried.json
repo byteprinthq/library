@@ -1,0 +1,90 @@
+{
+ "static-website-python": {
+  "sha256": "cf55d219b4dd38f5e0ab6005227fd346a771f21e3bd477ff2d5f6ada85260f3c",
+  "started": true
+ },
+ "mumble-server": {
+  "sha256": "047a4568a1f77696767f9f95ad3fefd768a4a8c42cb427e4dc0718a526f15379",
+  "started": true
+ },
+ "mariadb": {
+  "sha256": "312c42d1fbb4a586aede25a1a61002f6f8b3050f0c1fb490f0a730907cc72b87",
+  "started": true
+ },
+ "postgres-16": {
+  "sha256": "3e6ba89f2e087bdcbf2d511a2fe856992fcea605d6435acde3900e400ab98a15",
+  "started": true
+ },
+ "redis-7": {
+  "sha256": "a0a483bd2fe27eb7b643727866277da9c6fcbe4e59741bd347faa015167262a5",
+  "started": true
+ },
+ "python-generic": {
+  "sha256": "c206b4270eb76ec34e2f319686399d71bb92a424447babbd5a55ff73c0ce33f7",
+  "started": true
+ },
+ "mindustry": {
+  "sha256": "0bae72645884f24bc4d4a5f7427bdef72ad06aabf03c01bf5b5a4c163ec586e1",
+  "started": true
+ },
+ "openttd-server": {
+  "sha256": "8b01de07e7cc9f148c668d57d7f5016c5bb10542a0589d823e6fdd69dd28e600",
+  "started": true
+ },
+ "teeworlds": {
+  "sha256": "9c0f9b2fbfaf76e8e53ddfb675162beebd41e8e6a04d9375bc41c7a9c4e08caf",
+  "started": true
+ },
+ "tshock": {
+  "sha256": "eef909e005cbe80f7ff2ab7a0314d9f88ee099d034c5d2abb343d0a810aa092f",
+  "started": true
+ },
+ "node-js-generic": {
+  "sha256": "fd7c80d20764379f4a00f90832c11f98ff1f47b27de23d8536791ab28d77d950",
+  "started": true
+ },
+ "velocity": {
+  "sha256": "76b00ba7ff3c18ad73b56c0a77dc58594d48601e20e5880e3e0b315b13bc9ab1",
+  "started": true
+ },
+ "minetest": {
+  "sha256": "bd8b680e528c6416ba6d482d443ae4a01ddea39c8bc30fe9fca312c40aa3276b",
+  "started": true
+ },
+ "bungeecord": {
+  "sha256": "13fcb6f711738507b8ca96abaa27903f69c8b8e01c3f27652f746b3f7107a926",
+  "started": true
+ },
+ "lavalink": {
+  "sha256": "1e50446e0793ecdde2d52556f541b64c87c29841ae1b0d74a430b83f1b61a3f2",
+  "started": true
+ },
+ "redis-5": {
+  "sha256": "ce4b767b5b46100b31753b963e864b577883487bb9f38966674186aedf551625",
+  "started": true
+ },
+ "redis-6": {
+  "sha256": "54abe278fc642c407f2eca49cc67f54a8f7ea1d33f1cf928fe8565dc23987bd9",
+  "started": true
+ },
+ "gitea": {
+  "sha256": "eedee7b6eeeb542c5c5e59fa26a27b3dfe2d8af8ab52fd240499f8a7a78f26cd",
+  "started": true
+ },
+ "meilisearch": {
+  "sha256": "9e9a14049b818bdfb6935df1bb336123e89b2bb571b31152b06ad22ebf38f494",
+  "started": true
+ },
+ "rust-generic": {
+  "sha256": "7775f0c28432f034990930651a7645dd8ac52560fd7d70138239e93aaaa40726",
+  "started": true
+ },
+ "waterfall": {
+  "sha256": "a445610bd37153005942b0364ce78b1baf8de9c5be5992630f76b3a6adb1e43e",
+  "started": true
+ },
+ "travertine": {
+  "sha256": "83e5346f2715200094026c784cebbf35f8cd9de0e4cce7fb7fc87a8a5b382bd5",
+  "started": true
+ }
+}

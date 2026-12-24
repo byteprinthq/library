@@ -1,0 +1,1279 @@
+{
+ " ghcr.io/pterodactyl/yolks:dotnet_5": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ " ghcr.io/pterodactyl/yolks:wine_latest": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ " ghcr.io/pterodactyl/yolks:wine_staging": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "alpine:3.4": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "alpine:latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "bitnami/dotnet-sdk:6-debian-11": {
+  "arch": [],
+  "there": false,
+  "why": "HTTP 404"
+ },
+ "bmghosting/pterodactyl-holdfast": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "debian:bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "debian:bullseye-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:16-jdk-focal": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:17-jdk": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:18-jdk-jammy": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:21-jdk-jammy": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:8-jdk": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "eclipse-temurin:8-jdk-jammy": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/games:source": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/games:thebattleforwesnoth": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/installers:debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/steamcmd:debian": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/steamcmd:proton": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:mariadb_10.3": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:mongodb_6": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:mono_latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:node_16": {
+  "arch": [],
+  "there": false,
+  "why": "HTTP 404"
+ },
+ "ghcr.io/parkervcp/yolks:nodejs_16": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:nodejs_22": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:wine_latest": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/parkervcp/yolks:wine_staging": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/games:rust": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/installers:alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/installers:debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/steamcmd:debian": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_11": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_16": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_17": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_21": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_22": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_25": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:java_8": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:nodejs_24": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:nodejs_26": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:ubuntu": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:voice_mumble": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:wine_latest": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pelican-eggs/yolks:wine_staging": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/apps:uptimekuma": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:altv": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:arma3": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:conan_exiles": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:dayz": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:hytale": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:minetest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:mohaa": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:mta": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:rust": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:samp": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:source_bookworm": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/games:valheim": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/installers:alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/installers:debian": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/installers:debian_bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/installers:ubuntu": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:debian": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:dotnet": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:proton": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:sniper": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:ubuntu": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/steamcmd:ubuntu_24.04": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:alpine_tini": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bot_bastion": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bot_parkertron": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bot_red": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bot_sinusbot": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:box64": {
+  "arch": [
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bun_canary": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:bun_latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dart_2.17": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dart_2.18": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dart_2.19": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dart_3.3": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dart_stable": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:debian_bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_10": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_2.1": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_3.1": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_5": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_6": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_7": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_8": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:dotnet_9": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:elixir_1.12": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:elixir_1.13": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:elixir_1.14": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:elixir_1.15": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:elixir_latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:erlang_22": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:erlang_23": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:erlang_24": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:erlang_25": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:erlang_26": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_11": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_16": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_17": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_19": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_21": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_22": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_23": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_24": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_25": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:java_8": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mariadb_10.11": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mariadb_10.6": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mariadb_11.4": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mariadb_11.6": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mariadb_11.8": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mongodb_7": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mongodb_8": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:mono_latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_12_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_14_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_16_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_17_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_18_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_19": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_20_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_21": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_22": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_23": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_24": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:nodejs_25": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:postgres_13": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:postgres_14": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:postgres_15": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:postgres_16": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:postgres_17": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_2.7": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.10_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.11_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.12": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.13": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.7_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.8_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:python_3.9_debian": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:redis_5": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:redis_6": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:redis_7": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:rust_1.31": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:rust_1.56": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:rust_1.60": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:rust_latest": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:ubuntu": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:ubuntu_24.04": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:wine_devel": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:wine_latest": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "ghcr.io/pterodactyl/yolks:wine_staging": {
+  "arch": [
+   "amd64"
+  ],
+  "there": true
+ },
+ "golang:1.12-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "golang:1.15-buster": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "golang:1.19-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "golang:1.19.13-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "mariadb:10.3": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "mongo:6-focal": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "mongo:7-jammy": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "mongo:8-noble": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:16-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:18-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:18-bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:20-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:20-bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:20-trixie-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:21-bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:24-bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:lts-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "node:lts-bookworm-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "postgres:13-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "postgres:14-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "postgres:15-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "postgres:16-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "postgres:17-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "python:2.7-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "python:3.11-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "python:3.7-alpine": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "python:3.8-slim-bookworm": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ },
+ "rust:1.74-slim": {
+  "arch": [
+   "amd64",
+   "arm64"
+  ],
+  "there": true
+ }
+}

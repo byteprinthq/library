@@ -1,0 +1,218 @@
+{
+ "arclight": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Arclight",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "canvasmc": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "CanvasMC",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "clusterio": {
+  "default": 22,
+  "family": "nodejs",
+  "highest": 22,
+  "name": "Clusterio",
+  "needs": 22,
+  "read_from": "engines \"^22.18.0 || >=24.2.0\" of clusterio/clusterio"
+ },
+ "fabric": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Fabric",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "folia": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Folia",
+  "needs": 25,
+  "read_from": "PaperMC project list, 26.3"
+ },
+ "forge-minecraft": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Forge Minecraft",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "glowstone": {
+  "default": 8,
+  "family": "java",
+  "highest": 25,
+  "name": "Glowstone",
+  "needs": 8,
+  "read_from": "GlowstoneMC/Glowstone 2021.8.0, glowstone.jar"
+ },
+ "gryt-server": {
+  "default": 24,
+  "family": "nodejs",
+  "highest": 24,
+  "name": "Gryt Server",
+  "needs": 22,
+  "read_from": "engines \">=22.13\" of Gryt-chat/server"
+ },
+ "ksp-lmp": {
+  "default": 6,
+  "family": "dotnet",
+  "highest": 6,
+  "name": "KSP - LMP",
+  "needs": 6,
+  "read_from": "LunaMultiplayer/LunaMultiplayer 0.29.2, LunaMultiplayer-Server-Debug.zip"
+ },
+ "lavalink": {
+  "default": 21,
+  "family": "java",
+  "highest": 21,
+  "name": "Lavalink",
+  "needs": 17,
+  "read_from": "lavalink-devs/Lavalink 4.3.0, Lavalink.jar"
+ },
+ "mendil": {
+  "default": 26,
+  "family": "nodejs",
+  "highest": 26,
+  "name": "Mendil",
+  "needs": 22,
+  "read_from": "engines \">=22.12\" of ulaski/mendil"
+ },
+ "mindustry": {
+  "default": 21,
+  "family": "java",
+  "highest": 21,
+  "name": "Mindustry",
+  "needs": 17,
+  "read_from": "Anuken/Mindustry v160.9, server-release.jar"
+ },
+ "neoforge": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "NeoForge",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "paper": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Paper",
+  "needs": 25,
+  "read_from": "PaperMC project list, 26.4.1"
+ },
+ "purpur": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Purpur",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "purpur-geyser-floodgate": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Purpur-Geyser-Floodgate",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "quilt": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Quilt",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "reposilite": {
+  "default": 17,
+  "family": "java",
+  "highest": 21,
+  "name": "Reposilite",
+  "needs": 17,
+  "read_from": "dzikoysk/reposilite 3.6.9, reposilite-3.6.9-all.jar"
+ },
+ "sogebot": {
+  "default": 18,
+  "family": "nodejs",
+  "highest": 18,
+  "name": "SogeBot",
+  "needs": 16,
+  "read_from": "engines \">=16.11.1\" of sogebot/sogeBot"
+ },
+ "spigot": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Spigot",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "tmodloader": {
+  "default": 8,
+  "family": "dotnet",
+  "highest": 8,
+  "name": "tModloader",
+  "needs": 8,
+  "read_from": "tModLoader/tModLoader v2026.10.3.1, tModLoader.zip"
+ },
+ "travertine": {
+  "default": 22,
+  "family": "java",
+  "highest": 22,
+  "name": "Travertine",
+  "needs": 8,
+  "read_from": "PaperMC project list, 1.16"
+ },
+ "vanilla-minecraft": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Vanilla Minecraft",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "vanillacord": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "VanillaCord",
+  "needs": 25,
+  "read_from": "version table of Mojang, 26.4.1"
+ },
+ "velocity": {
+  "default": 25,
+  "family": "java",
+  "highest": 25,
+  "name": "Velocity",
+  "needs": 25,
+  "read_from": "PaperMC project list, 4.4.2-SNAPSHOT"
+ },
+ "viaproxy": {
+  "default": 21,
+  "family": "java",
+  "highest": 25,
+  "name": "ViaProxy",
+  "needs": 17,
+  "read_from": "ViaVersion/ViaProxy v3.5.1, ViaProxy-3.5.1.jar"
+ },
+ "waterfall": {
+  "default": 22,
+  "family": "java",
+  "highest": 22,
+  "name": "Waterfall",
+  "needs": 8,
+  "read_from": "PaperMC project list, 1.21"
+ }
+}

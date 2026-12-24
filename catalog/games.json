@@ -1,0 +1,557 @@
+{
+ "games": [
+  {
+   "id": "minecraft",
+   "name": "Minecraft",
+   "recommended": "paper",
+   "eggs": {
+    "paper": "paper",
+    "vanilla-minecraft": "vanilla",
+    "purpur": "purpur",
+    "fabric": "fabric",
+    "forge-minecraft": "forge",
+    "neoforge": "neoforge",
+    "vanilla-bedrock": "bedrock",
+    "velocity": "velocity",
+    "forge-enhanced": "forge",
+    "quilt": "quilt",
+    "spigot": "spigot",
+    "folia": "folia",
+    "purpur-geyser-floodgate": "crossplay",
+    "arclight": "hybrid",
+    "attack-of-the-b-team": "pack",
+    "blightfall": "pack",
+    "bungeecord": "proxy",
+    "canvasmc": "small",
+    "cuberite": "small",
+    "curseforge-generic": "pack",
+    "ftb-server": "pack",
+    "glowstone": "small",
+    "gomint": "small",
+    "ketting": "hybrid",
+    "krypton": "small",
+    "levilamina": "bedrock_other",
+    "limbo": "limbo",
+    "magma": "hybrid",
+    "modrinth-generic": "pack",
+    "mohistmc": "hybrid",
+    "nanolimbo": "limbo",
+    "nukkit": "bedrock_other",
+    "sponge": "sponge",
+    "spongeforge": "sponge",
+    "spongevanilla": "sponge",
+    "tekkit": "pack",
+    "tekkit-2": "pack",
+    "tekkit-classic": "pack",
+    "tekkit-legends": "pack",
+    "tekkit-smp": "pack",
+    "the-1-12-2-pack": "pack",
+    "the-1-7-10-pack": "pack",
+    "travertine": "proxy",
+    "vanilla-bedrock-arm64": "bedrock_arm",
+    "vanillacord": "small",
+    "viaaas": "proxy",
+    "viaproxy": "proxy",
+    "waterfall": "proxy"
+   }
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "recommended": "rust",
+   "eggs": {
+    "rust": "standard",
+    "rust-autowipe": "autowipe",
+    "rust-staging": "beta",
+    "rust-depotdownloader": "depot"
+   }
+  },
+  {
+   "id": "ark",
+   "name": "ARK",
+   "recommended": "ark-survival-ascended",
+   "eggs": {
+    "ark-survival-ascended": "ark_sa",
+    "ark-survival-evolved": "ark_se"
+   }
+  },
+  {
+   "id": "palworld",
+   "name": "Palworld",
+   "recommended": "palworld",
+   "eggs": {
+    "palworld": "standard",
+    "palworld-proton": "wine"
+   }
+  },
+  {
+   "id": "valheim",
+   "name": "Valheim",
+   "recommended": "valheim",
+   "eggs": {
+    "valheim": "standard",
+    "valheim-bepinex": "mods",
+    "valheim-plus-mod": "mods"
+   }
+  },
+  {
+   "id": "counter-strike",
+   "name": "Counter-Strike",
+   "recommended": "counter-strike-2",
+   "eggs": {
+    "counter-strike-2": "standard",
+    "counter-strike-source": "cs_source",
+    "counter-strike-1-6-rehlds": "cs_16",
+    "counter-strike-1-6-vanilla": "cs_16_vanilla"
+   }
+  },
+  {
+   "id": "fivem",
+   "name": "FiveM",
+   "recommended": "fivem",
+   "eggs": {
+    "fivem": "standard"
+   }
+  },
+  {
+   "id": "terraria",
+   "name": "Terraria",
+   "recommended": "terraria-vanilla",
+   "eggs": {
+    "terraria-vanilla": "standard",
+    "tshock": "tshock",
+    "tmodloader": "tmodloader",
+    "tshock-legacy": "old"
+   }
+  },
+  {
+   "id": "project-zomboid",
+   "name": "Project Zomboid",
+   "recommended": "project-zomboid",
+   "eggs": {
+    "project-zomboid": "standard"
+   }
+  },
+  {
+   "id": "satisfactory",
+   "name": "Satisfactory",
+   "recommended": "satisfactory",
+   "eggs": {
+    "satisfactory": "standard"
+   }
+  },
+  {
+   "id": "7-days-to-die",
+   "name": "7 Days to Die",
+   "recommended": "7-days-to-die",
+   "eggs": {
+    "7-days-to-die": "standard"
+   }
+  },
+  {
+   "id": "factorio",
+   "name": "Factorio",
+   "recommended": "factorio",
+   "eggs": {
+    "factorio": "standard",
+    "factorio-modupdate": "mods",
+    "factorio-arm64": "arm"
+   }
+  },
+  {
+   "id": "garry-s-mod",
+   "name": "Garry's Mod",
+   "recommended": "garry-s-mod-reworked",
+   "eggs": {
+    "garry-s-mod-reworked": "standard",
+    "garrys-mod": "alt"
+   }
+  },
+  {
+   "id": "team-fortress-2",
+   "name": "Team Fortress 2",
+   "recommended": "team-fortress-2",
+   "eggs": {
+    "team-fortress-2": "standard"
+   }
+  },
+  {
+   "id": "dayz",
+   "name": "DayZ",
+   "recommended": "dayz",
+   "eggs": {
+    "dayz": "standard"
+   }
+  },
+  {
+   "id": "arma-3",
+   "name": "Arma 3",
+   "recommended": "arma-3",
+   "eggs": {
+    "arma-3": "standard"
+   }
+  },
+  {
+   "id": "arma-reforger",
+   "name": "Arma Reforger",
+   "recommended": "arma-reforger",
+   "eggs": {
+    "arma-reforger": "standard"
+   }
+  },
+  {
+   "id": "enshrouded",
+   "name": "Enshrouded",
+   "recommended": "enshrouded",
+   "eggs": {
+    "enshrouded": "standard"
+   }
+  },
+  {
+   "id": "v-rising",
+   "name": "V Rising",
+   "recommended": "v-rising",
+   "eggs": {
+    "v-rising": "standard",
+    "v-rising-bepinex": "mods"
+   }
+  },
+  {
+   "id": "unturned",
+   "name": "Unturned",
+   "recommended": "unturned",
+   "eggs": {
+    "unturned": "standard"
+   }
+  },
+  {
+   "id": "conan-exiles",
+   "name": "Conan Exiles",
+   "recommended": "conan-exiles",
+   "eggs": {
+    "conan-exiles": "standard",
+    "conan-exiles-enhanced": "alt"
+   }
+  },
+  {
+   "id": "don-t-starve-together",
+   "name": "Don't Starve Together",
+   "recommended": "don-t-starve-together",
+   "eggs": {
+    "don-t-starve-together": "standard"
+   }
+  },
+  {
+   "id": "squad",
+   "name": "Squad",
+   "recommended": "squad",
+   "eggs": {
+    "squad": "standard",
+    "squad-wine": "wine"
+   }
+  },
+  {
+   "id": "scp-sl",
+   "name": "SCP: Secret Laboratory",
+   "recommended": "scp-sl",
+   "eggs": {
+    "scp-sl": "standard",
+    "scp-sl-exiled": "mods"
+   }
+  },
+  {
+   "id": "left-4-dead-2",
+   "name": "Left 4 Dead 2",
+   "recommended": "left-4-dead-2",
+   "eggs": {
+    "left-4-dead-2": "standard"
+   },
+   "art": "left-4-dead"
+  },
+  {
+   "id": "sons-of-the-forest",
+   "name": "Sons Of The Forest",
+   "recommended": "sons-of-the-forest",
+   "eggs": {
+    "sons-of-the-forest": "standard"
+   }
+  },
+  {
+   "id": "the-forest",
+   "name": "The Forest",
+   "recommended": "the-forest",
+   "eggs": {
+    "the-forest": "standard"
+   }
+  },
+  {
+   "id": "hytale",
+   "name": "Hytale",
+   "recommended": "hytale",
+   "eggs": {
+    "hytale": "standard"
+   }
+  },
+  {
+   "id": "redm",
+   "name": "RedM",
+   "recommended": "redm",
+   "eggs": {
+    "redm": "standard"
+   }
+  },
+  {
+   "id": "core-keeper",
+   "name": "Core Keeper",
+   "recommended": "core-keeper",
+   "eggs": {
+    "core-keeper": "standard"
+   }
+  },
+  {
+   "id": "vintage-story",
+   "name": "Vintage Story",
+   "recommended": "vintage-story",
+   "eggs": {
+    "vintage-story": "standard"
+   }
+  },
+  {
+   "id": "mindustry",
+   "name": "Mindustry",
+   "recommended": "mindustry",
+   "eggs": {
+    "mindustry": "standard"
+   }
+  },
+  {
+   "id": "barotrauma",
+   "name": "Barotrauma",
+   "recommended": "barotrauma",
+   "eggs": {
+    "barotrauma": "standard"
+   }
+  },
+  {
+   "id": "space-engineers",
+   "name": "Space Engineers",
+   "recommended": "space-engineers",
+   "eggs": {
+    "space-engineers": "standard",
+    "space-engineers-torch-server": "mods"
+   }
+  },
+  {
+   "id": "soulmask",
+   "name": "Soulmask",
+   "recommended": "soulmask",
+   "eggs": {
+    "soulmask": "standard"
+   }
+  },
+  {
+   "id": "mordhau",
+   "name": "Mordhau",
+   "recommended": "mordhau",
+   "eggs": {
+    "mordhau": "standard"
+   }
+  },
+  {
+   "id": "openttd",
+   "name": "OpenTTD",
+   "recommended": "openttd",
+   "eggs": {
+    "openttd": "standard",
+    "openttd-server": "alt"
+   }
+  },
+  {
+   "id": "ets2",
+   "name": "Euro Truck Simulator 2",
+   "recommended": "euro-truck-simulator-2-dedicated-server",
+   "eggs": {
+    "euro-truck-simulator-2-dedicated-server": "standard"
+   },
+   "art": "truck-simulator"
+  },
+  {
+   "id": "ats",
+   "name": "American Truck Simulator",
+   "recommended": "american-truck-simulator-dedicated-server",
+   "eggs": {
+    "american-truck-simulator-dedicated-server": "standard"
+   },
+   "art": "truck-simulator"
+  },
+  {
+   "id": "assetto-corsa",
+   "name": "Assetto Corsa",
+   "recommended": "assetto-corsa",
+   "eggs": {
+    "assetto-corsa": "standard",
+    "assetto-corsa-freeroam-ai": "mods"
+   }
+  },
+  {
+   "id": "beammp",
+   "name": "BeamMP",
+   "recommended": "beammp-servers",
+   "eggs": {
+    "beammp-servers": "standard"
+   }
+  },
+  {
+   "id": "teamspeak",
+   "name": "TeamSpeak",
+   "recommended": "teamspeak-6",
+   "eggs": {
+    "teamspeak-6": "ts6",
+    "teamspeak-3": "ts3",
+    "teamspeak6-server": "alt",
+    "teamspeak3-server-arm64": "arm",
+    "teamspeak6-server-arm64": "arm"
+   }
+  },
+  {
+   "id": "mumble",
+   "name": "Mumble",
+   "recommended": "mumble-server",
+   "eggs": {
+    "mumble-server": "standard"
+   }
+  },
+  {
+   "id": "node-js-generic",
+   "name": "Node.js",
+   "recommended": "node-js-generic",
+   "eggs": {
+    "node-js-generic": "own_code"
+   }
+  },
+  {
+   "id": "python-generic",
+   "name": "Python",
+   "recommended": "python-generic",
+   "eggs": {
+    "python-generic": "own_code"
+   }
+  },
+  {
+   "id": "insurgency",
+   "name": "Insurgency",
+   "recommended": "insurgency",
+   "eggs": {
+    "insurgency": "standard"
+   }
+  },
+  {
+   "id": "eco",
+   "name": "Eco",
+   "recommended": "eco",
+   "eggs": {
+    "eco": "standard"
+   }
+  },
+  {
+   "id": "among-us",
+   "name": "Among Us",
+   "recommended": "among-us-impostor-server",
+   "eggs": {
+    "among-us-impostor-server": "standard"
+   }
+  },
+  {
+   "id": "astroneer-dedicated-server",
+   "name": "Astroneer",
+   "recommended": "astroneer-dedicated-server",
+   "eggs": {
+    "astroneer-dedicated-server": "standard"
+   }
+  },
+  {
+   "id": "subnautica",
+   "name": "Subnautica",
+   "recommended": "subnautica",
+   "eggs": {
+    "subnautica": "standard"
+   }
+  },
+  {
+   "id": "starbound",
+   "name": "Starbound",
+   "recommended": "starbound",
+   "eggs": {
+    "starbound": "standard"
+   }
+  },
+  {
+   "id": "icarus",
+   "name": "Icarus",
+   "recommended": "icarus-dedicated",
+   "eggs": {
+    "icarus-dedicated": "standard"
+   }
+  },
+  {
+   "id": "postgres",
+   "name": "PostgreSQL",
+   "recommended": "postgres-17",
+   "eggs": {
+    "postgres-17": "standard",
+    "postgres-16": "older_version",
+    "postgres-15": "older_version",
+    "postgres-14": "older_version",
+    "postgres-13": "older_version"
+   }
+  },
+  {
+   "id": "redis",
+   "name": "Redis",
+   "recommended": "redis-7",
+   "eggs": {
+    "redis-7": "standard",
+    "redis-6": "older_version",
+    "redis-5": "older_version"
+   }
+  },
+  {
+   "id": "mariadb",
+   "name": "MariaDB",
+   "recommended": "mariadb",
+   "eggs": {
+    "mariadb": "standard",
+    "mariadb-10-3": "older_version"
+   }
+  },
+  {
+   "id": "openra",
+   "name": "OpenRA",
+   "recommended": "openra",
+   "eggs": {
+    "openra": "standard",
+    "openra-red-alert": "alt",
+    "openra-tiberian-dawn": "alt",
+    "openra-dune2000": "alt"
+   }
+  },
+  {
+   "id": "trackmania",
+   "name": "Trackmania",
+   "recommended": "trackmania-2020",
+   "eggs": {
+    "trackmania-2020": "standard",
+    "trackmania": "older_version"
+   }
+  },
+  {
+   "id": "wreckfest",
+   "name": "Wreckfest",
+   "recommended": "wreckfest-2",
+   "eggs": {
+    "wreckfest-2": "standard",
+    "wreckfest": "older_version"
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "pterodactyl/game-eggs": "e9a5c5d79331ffc3477855c121d2b2ee5db4d10f",
+ "pterodactyl/application-eggs": "19fa045c7f462ebf9570143d46f39041c6f221df",
+ "pterodactyl/generic-eggs": "b634a1df2e35cc3ce62096d9c8e8f9e24a77576b",
+ "pelican-eggs/games-steamcmd": "3cb272c0037b1f8b0ac38998998719a155e500fa",
+ "pelican-eggs/minecraft": "761d9166858a9ff5b99e4402a643420825c38c38",
+ "pelican-eggs/games-standalone": "b83e67bc267ecfab57cf64e33552e253dfd6e8da",
+ "pelican-eggs/voice": "b25c93abbacbfc8162a4035d2944995d47288444",
+ "pelican-eggs/generic": "eec3d4b153ccb8b901905b486f29d4d199154f5b",
+ "pelican-eggs/chatbots": "5990a0d24d35578c1c2bb5d6642ff19cd585d7d0",
+ "pelican-eggs/software": "9bbbe47b12b269ba8fa9af2a1ce37ea667818ebd",
+ "pelican-eggs/database": "efd5983aa52aa0446c11bc6d8f696f788cdfc8e7",
+ "pelican-eggs/storage": "b69ead0c4fd09367f87ee6c2b9f0b405498b638a",
+ "pelican-eggs/monitoring": "3ebb141a8dd7d3eccb4aebf9aaee7f749a3d4529"
+}

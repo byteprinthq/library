@@ -1,0 +1,35 @@
+{
+  "id": "library",
+  "name": "Game Library",
+  "version": "1.0.0",
+  "author": "Zrzur",
+  "license": "PolyForm-Perimeter-1.0.0",
+  "icon": "art/icon.png",
+  "description": "Well-known games, ready made: add one with a press instead of hunting for egg files.",
+  "provider": "GameLibrary\\GameLibraryProvider",
+  "autoload": {
+    "GameLibrary\\": "php/"
+  },
+  "requires": {
+    "panel": "^2.0",
+    "php": "^8.3",
+    "sdk": "^2.0"
+  },
+  "ui": {
+    "entry": "dist/client.js",
+    "mode": "native",
+    "prefix": "librx",
+    "screens": [
+      {
+        "id": "admin",
+        "area": "admin",
+        "path": "library",
+        "nav": {
+          "label": "Game Library",
+          "icon": "library",
+          "order": 55
+        }
+      }
+    ]
+  }
+}

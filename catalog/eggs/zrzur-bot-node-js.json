@@ -1,0 +1,42 @@
+{
+    "_comment": "Written for Game Library by Zrzur, MIT.",
+    "meta": {
+        "version": "PTDL_v2",
+        "update_url": null
+    },
+    "exported_at": "2026-12-23T00:00:00+00:00",
+    "name": "Zrzur Bot (Node.js)",
+    "author": "eggs@zrzur.com",
+    "description": "A bot for Zrzur to start from, written with the official library @zrzur/sdk. It answers the command /ping; change index.js to make it yours. Create the bot in the Zrzur Developer Portal and paste its token.",
+    "features": [],
+    "docker_images": {
+        "Nodejs 22": "ghcr.io/pterodactyl/yolks:nodejs_22"
+    },
+    "file_denylist": [],
+    "startup": "npm install --omit=dev && node index.js",
+    "config": {
+        "files": "{}",
+        "startup": "{\"done\": \"Logged in as\"}",
+        "logs": "{}",
+        "stop": "^C"
+    },
+    "scripts": {
+        "installation": {
+            "script": "#!/bin/ash\nmkdir -p /mnt/server\ncd /mnt/server\n[ -f package.json ] || cat > package.json <<'FILE'\n{\n    \"name\": \"zrzur-bot\",\n    \"private\": true,\n    \"type\": \"module\",\n    \"main\": \"index.js\",\n    \"dependencies\": {\n        \"@zrzur/sdk\": \"2.5.0\"\n    }\n}\nFILE\n[ -f index.js ] || cat > index.js <<'FILE'\nimport { Client, Events, GatewayIntentBits, REST, Routes } from '@zrzur/sdk/bot';\n\nconst client = new Client({ intents: [GatewayIntentBits.Guilds] });\n\nclient.on(Events.ClientReady, async (ready) => {\n    const rest = new REST().setToken(process.env.ZRZUR_BOT_TOKEN);\n    await rest.put(Routes.applicationCommands(ready.user.id), { body: [{ name: 'ping', description: 'Replies with Pong!' }] });\n    console.log(`Logged in as ${ready.user.tag}`);\n});\n\nclient.on(Events.InteractionCreate, async (interaction) => {\n    if (interaction.isChatInputCommand() && interaction.commandName === 'ping') await interaction.reply('Pong!');\n});\n\nclient.login(process.env.ZRZUR_BOT_TOKEN);\nFILE\n",
+            "container": "ghcr.io/pterodactyl/installers:alpine",
+            "entrypoint": "ash"
+        }
+    },
+    "variables": [
+        {
+            "name": "Bot token",
+            "description": "From the Zrzur Developer Portal (developers.zrzur.com). Keep it secret.",
+            "env_variable": "ZRZUR_BOT_TOKEN",
+            "default_value": "",
+            "user_viewable": true,
+            "user_editable": true,
+            "rules": "required|string|max:256",
+            "field_type": "text"
+        }
+    ]
+}
