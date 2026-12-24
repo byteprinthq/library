@@ -47,6 +47,7 @@ return [
         'runs_download' => 'Das Installationsskript führt ein Skript aus, das es aus dem Internet lädt.',
         'paste_site' => 'Das Installationsskript holt eine Datei von einer Paste-Seite, die ihr Verfasser ändern kann.',
         'changed_start' => 'Wir haben dem Startbefehl eine Prüfung hinzugefügt, damit das Panel erkennt, dass er läuft.',
+        'changed_stop' => 'Wir haben geändert, wie er angehalten wird: Das Spiel bekommt das Stoppsignal jetzt selbst. Vorher blieb er für immer bei „Stoppt“.',
         'edit_done' => 'Das Panel zeigt „Läuft“, sobald dein Programm die Wörter ausgibt, auf die das Egg wartet. Ändere sie im Egg auf deine eigenen.',
         'changed_java' => 'Die neueste Version braucht ein neueres Java als das Egg wählte; wir haben das neuere vorangestellt.',
         'changed_dotnet' => 'Die neueste Version braucht ein neueres .NET als das Egg wählte; wir haben das neuere vorangestellt.',

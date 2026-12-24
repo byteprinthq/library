@@ -183,8 +183,10 @@ def notes_of(egg, kind, group, images, script):
         notes.append('licence_accept')
     if 'D_URL=packages/$COMMUNITY_GAME_AUTOR' in str((egg.get('scripts') or {}).get('installation', {}).get('script')):
         notes.append('changed_download')
-    if '== *.js ]]' in str(egg.get('startup')) and str(egg.get('name')).lower() == 'node.js generic':
+    if '"${MAIN_FILE: -3}" == ".js" ]]' in str(egg.get('startup')) and str(egg.get('name')).lower() == 'node.js generic':
         notes.append('changed_js')
+    if str(egg.get('startup')).startswith('exec luanti '):
+        notes.append('changed_stop')
     if '--no-auth-warning ping' in str(egg.get('startup')):
         notes.append('changed_start')
     seen = set()
@@ -383,8 +385,16 @@ def own_changes(data, egg):
         egg['docker_images'] = dict([first, *[pair for pair in images if pair[1] != first[1]]])
         changed = True
     # With quotes the pattern is only the text "*.js", so every JavaScript file went to ts-node and crashed there.
-    if '== "*.js" ]]' in egg.get('startup', ''):
-        egg['startup'] = egg['startup'].replace('== "*.js" ]]', '== *.js ]]')
+    # A star in the start line is no better: the image reads the line without quotes, so it becomes the names of the files.
+    for test in ('"${MAIN_FILE}" == "*.js" ]]', '"${MAIN_FILE}" == *.js ]]'):
+        if test in egg.get('startup', ''):
+            egg['startup'] = egg['startup'].replace(test, '"${MAIN_FILE: -3}" == ".js" ]]')
+            changed = True
+    # Luanti with its console takes no command that stops it. An interrupt does, but the image has no start helper: the
+    # signal only reaches process 1, so the game takes the place of the shell of the image.
+    if egg.get('startup', '').startswith('luanti '):
+        egg['startup'] = 'exec ' + egg['startup']
+        egg['config']['stop'] = '^C'
         changed = True
     # Luanti: the script picked the download address out of a web page that no longer has it, so no game was installed.
     script = str((egg.get('scripts') or {}).get('installation', {}).get('script') or '')
@@ -396,6 +406,16 @@ def own_changes(data, egg):
     if re.match(r'^redis-\d', name) and DAEMON in egg.get('startup', '') and 'no-auth-warning ping' not in egg['startup']:
         egg['startup'] = egg['startup'].replace(DAEMON, DAEMON + 'sleep 1 && redis-cli -p ${SERVER_PORT} -a ${SERVER_PASSWORD} --no-auth-warning ping && ')
         egg['config']['startup'] = json.dumps({'done': 'PONG'}, indent=4)
+        changed = True
+    # redis-cli on a terminal waits for "Enter", which the line break the panel sends is not. On a plain terminal it reads lines.
+    if re.match(r'^redis-\d', name) and 'TERM=dumb' not in egg.get('startup', ''):
+        plain = re.sub(r'&& (redis-cli -p \{\{SERVER_PORT\}\}(?: -a \{\{SERVER_PASSWORD\}\})?(?:;| &&) )', r'&& TERM=dumb \1', egg.get('startup', ''), count=1)
+        changed = changed or plain != egg.get('startup', '')
+        egg['startup'] = plain or egg.get('startup', '')
+    # The same eggs wait in redis-cli, below the shell of the image, so an interrupt reaches nobody. The word ends redis-cli,
+    # and the start command saves and shuts the database down after it.
+    if re.match(r'^redis-\d', name) and 'shutdown save' in egg.get('startup', '') and egg['config'].get('stop') == '^C':
+        egg['config']['stop'] = 'exit'
         changed = True
     data = (json.dumps(egg, indent=4) + '\n').encode() if changed else data
     now = list((egg.get('docker_images') or {}).values())[:1]

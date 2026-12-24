@@ -5,7 +5,7 @@ import { api, neededOf, stopOf, type Form, type NewServer } from './api';
 import { Trouble } from './parts';
 import { megabytes, useWords } from './words';
 
-const ACCOUNTS = ['changed_start', 'changed_java', 'changed_dotnet', 'changed_node', 'changed_download', 'changed_system', 'licence_accept', 'changed_js', 'edit_done', 'unlisted', 'runs_download', 'paste_site', 'mojang_eula', 'steam_login', 'fivem_key', 'gslt', 'own_key', 'hytale_account'];
+const ACCOUNTS = ['changed_start', 'changed_stop', 'changed_java', 'changed_dotnet', 'changed_node', 'changed_download', 'changed_system', 'licence_accept', 'changed_js', 'edit_done', 'unlisted', 'runs_download', 'paste_site', 'mojang_eula', 'steam_login', 'fivem_key', 'gslt', 'own_key', 'hytale_account'];
 
 export function Create({ egg, onBack, onClose }: { egg: number; onBack: () => void; onClose: () => void }) {
     const { t, problem } = useWords();

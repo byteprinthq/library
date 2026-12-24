@@ -47,6 +47,7 @@ return [
         'runs_download' => 'El script de instalación ejecuta un script que descarga de internet.',
         'paste_site' => 'El script de instalación obtiene un archivo de una web de textos, que su autor puede cambiar.',
         'changed_start' => 'Añadimos una comprobación al comando de arranque para que el panel vea que está en marcha.',
+        'changed_stop' => 'Cambiamos cómo se detiene: ahora el propio juego recibe la señal de parada. Antes se quedaba en «Deteniendo» para siempre.',
         'edit_done' => 'El panel muestra «En marcha» cuando tu programa escribe las palabras que espera este egg. Cámbialas por las tuyas.',
         'changed_java' => 'La versión más nueva necesita un Java más nuevo que el que elegía el egg; lo pusimos primero.',
         'changed_dotnet' => 'La versión más nueva necesita un .NET más nuevo que el que elegía el egg; lo pusimos primero.',

@@ -16,7 +16,7 @@
   "started": true
  },
  "redis-7": {
-  "sha256": "a0a483bd2fe27eb7b643727866277da9c6fcbe4e59741bd347faa015167262a5",
+  "sha256": "3ff7fe236183ea169d7c1d2adb38aeca8d9ee68c261ac5705aac9e2ba245cdad",
   "started": true
  },
  "python-generic": {
@@ -40,7 +40,7 @@
   "started": true
  },
  "node-js-generic": {
-  "sha256": "fd7c80d20764379f4a00f90832c11f98ff1f47b27de23d8536791ab28d77d950",
+  "sha256": "b5ec6b33e6684b7ffc268f26fba701ddd790b9657beb9b2f5435d84ed7cce795",
   "started": true
  },
  "velocity": {
@@ -48,7 +48,7 @@
   "started": true
  },
  "minetest": {
-  "sha256": "bd8b680e528c6416ba6d482d443ae4a01ddea39c8bc30fe9fca312c40aa3276b",
+  "sha256": "4c1fe4d73a2d8d3660e323782cb83381d36ffd065a8f970760389ead13af6e73",
   "started": true
  },
  "bungeecord": {
@@ -60,11 +60,11 @@
   "started": true
  },
  "redis-5": {
-  "sha256": "ce4b767b5b46100b31753b963e864b577883487bb9f38966674186aedf551625",
+  "sha256": "01a2c75ff41d5756378fd241fc3a73350da117ddbbefedaac31feee6ba8fd85e",
   "started": true
  },
  "redis-6": {
-  "sha256": "54abe278fc642c407f2eca49cc67f54a8f7ea1d33f1cf928fe8565dc23987bd9",
+  "sha256": "75d5d0cad622cc72330eb92ab1550c77b88061a337da2901cea2f9cb44aa2323",
   "started": true
  },
  "gitea": {

@@ -47,6 +47,7 @@ return [
         'runs_download' => 'The installation script runs a script it downloads from the internet.',
         'paste_site' => 'The installation script fetches a file from a paste site, which anyone who wrote it can change.',
         'changed_start' => 'We added one check to its start command, so that the panel sees when it runs.',
+        'changed_stop' => 'We changed how it is stopped: the game now gets the stop signal itself. Before, it stayed at Stopping for ever.',
         'edit_done' => 'The panel shows Running when your program prints the words this egg waits for. Change them in the egg to your own.',
         'changed_java' => 'The newest version needs a newer Java than this egg picked, so we made a newer one the first choice.',
         'changed_dotnet' => 'The newest version needs a newer .NET than this egg picked, so we made a newer one the first choice.',

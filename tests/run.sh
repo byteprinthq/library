@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # run.sh <panel> [part ...]: every test of Game Library on a test panel with the extension installed (byteprint-live2 ...).
 # Takes away only what it made (the route tests work in a transaction that is rolled back). Never point it at a panel
-# people use. Parts: list words units catalogue routes. Real starts take long and are not part of it: see tests/real.sh.
+# people use. Parts: list start words units catalogue routes. Real starts take long and are not part of it: see tests/real.sh.
 set -u; cd "$(dirname "$0")"; export MSYS_NO_PATHCONV=1
 panel=${1:?which panel, e.g. byteprint-live2}; shift; box=$panel-panel-1
-parts=${*:-list words units catalogue routes}
+parts=${*:-list start words units catalogue routes}
 dir=/tmp/library-run$$-$RANDOM
 bad=0
 docker exec "$box" php -v >/dev/null 2>&1 || { echo "setup: the panel $box does not answer"; exit 1; }
@@ -34,6 +34,7 @@ for part in $parts; do
             accepted=$(grep -rlE 'license_accepted=1|"default_value": *"accept"|eula=true' ../catalog/eggs | head -n 5)
             if [ -z "$accepted" ]; then echo "licences: none is accepted for the owner"; else echo "licences: WRONG, accepted in: $accepted"; bad=1; fi
             if [ -z "$named" ]; then echo "names: no other messenger is named"; else echo "names: WRONG, another messenger is named:"; echo "$named"; bad=1; fi ;;
+        start) if bash startline.sh; then echo "start: the Node.js start line is right"; else echo "start: WRONG"; bad=1; fi ;;
         words) out=$(inside 120 "$dir/tests/words.php" "$dir"); told words $? "$out" ;;
         units) out=$(inside 200 "$dir/tests/units.php"); told units $? "$out" ;;
         catalogue) out=$(inside 300 "$dir/tests/catalogue.php" "$dir/catalog"); told catalogue $? "$out" ;;

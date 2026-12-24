@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- Node.js egg: the start line works with any number of JavaScript files, also with the one Apps writes for npm start
+- Luanti stops again: the game gets the stop signal itself
+- Redis 5, 6 and 7 stop when asked
+
 ## 1.0.0
 
 - 242 well-known games and programs as cards, with all kinds of a game inside

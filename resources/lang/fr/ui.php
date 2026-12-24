@@ -47,6 +47,7 @@ return [
         'runs_download' => 'Le script d’installation exécute un script qu’il télécharge sur internet.',
         'paste_site' => 'Le script d’installation récupère un fichier sur un site de partage de texte, que son auteur peut changer.',
         'changed_start' => 'Nous avons ajouté une vérification à la commande de démarrage pour que le panneau voie qu’il tourne.',
+        'changed_stop' => 'Nous avons changé la façon de l’arrêter : le jeu reçoit maintenant lui-même le signal d’arrêt. Avant, il restait sur « Arrêt en cours » pour toujours.',
         'edit_done' => 'Le panneau affiche « En cours » quand votre programme écrit les mots attendus par cet egg. Remplacez-les par les vôtres.',
         'changed_java' => 'La dernière version demande un Java plus récent que celui choisi par l’egg : nous l’avons mis en premier.',
         'changed_dotnet' => 'La dernière version demande un .NET plus récent que celui choisi par l’egg : nous l’avons mis en premier.',
