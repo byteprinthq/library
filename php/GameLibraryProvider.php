@@ -19,7 +19,10 @@ final class GameLibraryProvider extends ExtensionProvider
         if ($loader instanceof FileLoader) {
             $loader->addPath($this->extensionPath('resources', 'activity'));
         }
-        $this->registerApiRoutes();
+        // Only for our own addresses: routes nobody asks for make every page of the panel slower.
+        if (OwnRoutes::needed($this->id())) {
+            $this->registerApiRoutes();
+        }
         // Removing the extension drops its own table. The eggs it added stay: they are the owner's.
         Event::listen(ExtensionRemoving::class, function (ExtensionRemoving $event): void {
             if ($event->manifest->id === $this->id()) {

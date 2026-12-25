@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Every page of the panel starts faster: the addresses of Game Library are only read when somebody asks for them
+
 ## 1.0.1
 
 - Node.js egg: the start line works with any number of JavaScript files, also with the one Apps writes for npm start
